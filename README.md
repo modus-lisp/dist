@@ -127,8 +127,8 @@ the path. To rebuild: `./build.sh`, then commit and push.
 
 ## modus binaries
 
-`bin/RELEASE/` holds modus itself, built three times on three hosts (SBCL, then the release's
-own Linux and Windows builders) with byte-identical results:
+`bin/RELEASE/` holds modus itself, built on SBCL and again by the release's own builders
+(Linux, and through `20261128` Windows under Wine too) with byte-identical results:
 `modus-linux-x64`, `modus-windows-x64.exe`, `modus-macos-arm64` and the builders that rebuild
 them.  Since `20261128` there are two more:
 
@@ -144,4 +144,4 @@ them.  Since `20261128` there are two more:
 
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
-Latest: [`bin/20261128/`](bin/20261128/).
+Latest: [`bin/20261207/`](bin/20261207/).
