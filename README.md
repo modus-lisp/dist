@@ -142,6 +142,11 @@ them.  Since `20261128` there are two more:
   and `--kiln windows` builds and installs modus from it.  It needs no git, bash or SBCL
   (kiln's README, "On Windows, with nothing but modus.exe").
 
+Since `20261216` every program is attested: built in an AMD SEV-SNP confidential VM by a bare-metal
+modus, with a CPU-signed report under `attest/`.  `attest/verify.sh` checks them, and `RELEASE.md`
+says what that does and does not prove.  That release also adds `modus-linux-arm64` and
+`modus.mvmw`, the web image.
+
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
-Latest: [`bin/20261207/`](bin/20261207/).
+Latest: [`bin/20261216/`](bin/20261216/).
