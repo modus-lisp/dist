@@ -150,3 +150,9 @@ says what that does and does not prove.  That release also adds `modus-linux-arm
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
 Latest: [`bin/20261216/`](bin/20261216/).
+
+### The desk as a bootable disk (proof of concept)
+
+[`bin/pc-20261217/`](bin/pc-20261217/) is the modus desk for a USB stick or SD card: it boots
+64-bit UEFI PCs and Intel Macs, with no other operating system under it. `RELEASE.md` there says what
+has been tried and what it does not do. It is not attested.
