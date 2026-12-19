@@ -153,6 +153,8 @@ Latest: [`bin/20261216/`](bin/20261216/).
 
 ### The desk as a bootable disk (proof of concept)
 
-[`bin/pc-20261217/`](bin/pc-20261217/) is the modus desk for a USB stick or SD card: it boots
-64-bit UEFI PCs and Intel Macs, with no other operating system under it. `RELEASE.md` there says what
-has been tried and what it does not do. It is not attested.
+[`bin/pc-20261219/`](bin/pc-20261219/) is the modus desk for a USB stick or SD card: it boots
+64-bit UEFI PCs and Intel Macs, with no other operating system under it. Since
+[`bin/pc-20261217/`](bin/pc-20261217/) it has Media (films from the disk's `MEDIA` folder), settings
+and apps as files on the disk, and a faster desk. `RELEASE.md` there says what has been tried and what
+it does not do. It is not attested.
