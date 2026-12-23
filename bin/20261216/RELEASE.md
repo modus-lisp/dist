@@ -1,5 +1,23 @@
 # modus release 2026-12-16: the first attested release
 
+> **WITHDRAWN 2026-12-23: these attestations prove nothing about what was built.**
+> The builder used for this release finished its round by dropping into a Lisp REPL on its serial
+> port, and the serial port belongs to the host.  Anyone able to launch a guest on the attesting
+> CPU (chip_id in `attest/CHIP_ID`, the EPYC 7C13 that signed every report here) and type at that
+> port can run `(snp-attestation-report <any 64 bytes>)` and get a report, signed by the CPU under
+> this builder's measurement, over any REPORT_DATA they like.  So a report that passes
+> `attest/verify.sh` shows only that this builder ran on that CPU, not which manifest it produced.
+> Every report under these measurements, past or future, could have been made that way by whoever
+> had access to that CPU, the host's administrator included.  We did it: `../20261222/attest/forged-report.bin`
+> is a report from the published `20261222` linux-x64 builder over 64 bytes of `0x42`, and it
+> passes the signature, chain, measurement and chip_id checks.
+>
+> The programs are withdrawn.  Their bytes were byte-identical to SBCL's build of the source commit
+> below, which does not depend on the attestation, so a copy you already have and that matches
+> `SHA256SUMS` is the program built from that source; but use [`20261223`](../20261223/), built by
+> a builder with no REPL that asks the CPU for exactly two reports and then erases its keys.
+> `attest/` stays as the record.
+
 > **Threads are broken in this release's two arm64 programs.**  `modus-linux-arm64` and
 > `modus-macos-arm64` usually crash or hang when a program starts a thread.  Use
 > [`20261222`](../20261222/) instead; it fixes this and is attested the same way.  The x86-64
