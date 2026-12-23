@@ -1,0 +1,344 @@
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: blob   e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002c81820 kernel 0000000002c71820
+stage0-builder: RAM: 00000000000a4f0c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: PCI 00:03.0 10411af4 BAR01=c0000000 BAR04=c0004000
+stage0-builder: kernel to #x100000, jump
+MODUS-CL
+E2SMOKE-START
+add=3
+sqr=25
+defcall=49
+persist-call=36
+persist-fn=45
+E2SMOKE-END
+AB-CLOCK tsc-hz 2002043797 uptime 21326 ms
+AB-MEMMAP status=0 entries=2 (ExitBootServices tries 0, last GetMemoryMap status 0)
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+WARNING: undefined function: %HA-CARVE
+WARNING: undefined function: %HA-PERCPU-BASE
+WARNING: undefined function: %HA-PERCPU-INIT-CPU
+WARNING: undefined function: %HA-SET-PERCPU-MODE
+WARNING: undefined function: %RT-THREADS-ON
+WARNING: undefined function: %HA-PERCPU-MODE
+WARNING: undefined function: %CLI-EXIT
+WARNING: undefined function: %RT-ENTER-SIZED
+WARNING: undefined function: %HA-LAYOUT-P
+WARNING: undefined function: %ALIEN-SCRATCH
+WARNING: undefined function: %HA-ZERO
+WARNING: undefined function: %SBS-POLL-IN
+WARNING: undefined function: %SBS-STAT-FIELD
+WARNING: undefined function: %SBS-FSTAT-FIELD
+WARNING: undefined function: %SBS-CHMOD
+WARNING: undefined function: %SBS-UNLINK
+WARNING: undefined function: %SYS-FTRUNCATE
+WARNING: undefined function: %PROC-IOCTL-BUF
+WARNING: undefined function: %PROC-IOCTL-ADDR
+WARNING: undefined function: %PROC-WAIT
+WARNING: undefined function: %PROC-FIND-PROGRAM
+WARNING: undefined function: %PROC-CLOSE
+WARNING: undefined function: %PROC-OPEN
+WARNING: undefined function: %PROC-PIPE
+WARNING: undefined function: %PROC-OPENPT
+WARNING: undefined function: %PROC-SPAWN-2
+WARNING: undefined function: %PROC-KILL
+WARNING: undefined function: %BACKTRACE-LIST
+WARNING: undefined function: %PRINT-BACKTRACE
+WARNING: undefined function: %PRINT-FAULT-BACKTRACE
+WARNING: undefined function: %FAULT-BACKTRACE-LIST
+WARNING: undefined function: %SBS-OPEN-PATH
+WARNING: undefined function: %SBS-CLOSE
+WARNING: undefined function: %SBS-FSYNC
+WARNING: undefined function: %SBS-SYMLINK
+WARNING: undefined function: %SBS-READLINK
+WARNING: undefined function: %SBS-CHDIR
+WARNING: undefined function: %SBS-KILL
+WARNING: undefined function: %SBS-GETGID
+WARNING: undefined function: %CLI-ARGC
+WARNING: undefined function: %CLI-ARGV-BASE
+WARNING: undefined function: %CLI-READ-PTR
+WARNING: undefined function: %CLI-CSTR-AT
+WARNING: undefined function: %SBS-OPEN
+WARNING: undefined function: %SBS-BIND-UN
+WARNING: undefined function: %SBS-BIND-IN
+WARNING: undefined function: %SBS-LISTEN
+WARNING: undefined function: %SBS-ACCEPT
+WARNING: undefined function: %SBS-CONNECT-UN
+WARNING: undefined function: %SBS-CONNECT-IN
+WARNING: undefined function: %SBS-SHUTDOWN
+WARNING: undefined function: %SBS-GETNAME
+WARNING: undefined function: %SBS-SENDTO
+WARNING: undefined function: SOCKET-SEND
+WARNING: undefined function: %SBS-RECVFROM
+WARNING: undefined function: %SBS-FROM-IP
+WARNING: undefined function: %SBS-FROM-PORT
+WARNING: undefined function: SOCKET-RECV
+WARNING: undefined function: %SBS-GETOPT
+WARNING: undefined function: %SBS-SETOPT
+WARNING: undefined function: DNS-LOOKUP
+WARNING: undefined function: %FORMAT-DOTTED-IP
+WARNING: undefined function: NOT-FIXED-OBJECT
+WARNING: undefined function: NOT-FIXED-WHAT
+WARNING: undefined function: %ARENA-AVAILABLE-P
+  WARN: implicit global +CTL-SIZE+
+  WARN: implicit global +ARENA-CHUNK+
+  WARN: implicit global +STATIC-CHUNK+
+AB: natrium loaded in 2949 ms
+AB-HOST-DATA caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+AB-INPUTS 29081600 bytes sha256 caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222 (1788 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 976 files, 28317600 bytes from the input archive (uptime 26126 ms)
+AB-TARGET linux-x64
+AB: building mvm/build-generic-cli.lisp
+WARNING: undefined function: MODUS-INT::%CLI-COLLECT-ARGV
+WARNING: undefined function: MODUS-INT::%CLI-COLLECT-ARGV
+WARNING: undefined function: %HOST-ADOPT-CONSTANTS
+  WARN: implicit global *POSIX-ARGV*
+Loading MVM system...
+WARNING: undefined function: %SOURCE-CELL-AS-TEXT
+
+=== Building generic Modus image ===
+Reading source files...
+  FASL fingerprint: (defun %fasl-compiler-fingerprint () "mfasl1-6F6F9C471678BDC4-x64")
+WARNING: undefined function: LAYOUT-COINIT-REST-TEXT
+  WARN: implicit global *SELFHOST-CROSS-TOOLING-SOURCE*
+  prelude: 301148 chars
+  gc:      166235 chars
+  hosted-actors: 839586 chars
+  rt:      20069 chars
+  rtest:   24174 chars
+  bridge:  2973615 chars
+Generating sft-auto / sym-name-auto / runtime-macros init...
+  genera:  34172 chars (compat source baked for boot-time eval)
+  sb-shim: 176144 chars (sb-thread/sb-bsd-sockets source baked for boot-time eval)
+  asdf:    115531 chars (interface source baked for boot-time eval)
+  WARN: implicit global *NC-LEAN-BOOT-SKIP*
+WARNING: undefined function: %NC-FILTER
+WARNING: undefined function: %NC-LEAN-KERNEL-MAIN
+WARNING: undefined function: %NC-ADD-SYMBOLS
+WARNING: undefined function: %NC-EMITTED-CALLEE-ROOTS
+WARNING: undefined function: %NC-SHAKE
+  WARN: implicit global *SHAKE-KEPT-PREFIXES*
+WARNING: undefined function: %NC-EMITTED-CALLEE-ROOTS
+WARNING: undefined function: %SHAKE-ADD-TOKENS
+WARNING: undefined function: %SHAKE-DEFUNS
+  WARN: implicit global *SELFHOST-CROSS-TOOLING-SOURCE*
+  defuns found: 6746
+  kernel globals found: 1330
+  sft-auto: 564677 chars
+  symbol names found: 17189
+  WARN: implicit global *MAC-COLD-NAMES-OUT*
+  WARN: implicit global *NOKIA-COLD-NAMES-OUT*
+  macro names found: 90
+Assembling full source...
+Full source: 9481445 characters
+Blob read check: OK (0 skipped forms)
+;; image arity check: all
+
+Compiling generic image (9481445 chars)...
+  NOTE: redefining DO-TESTS  (old: mvm/rt.lisp:288, new: mvm/rtest.lisp:414)
+  WARN: implicit global PI
+  NOTE: redefining %CORE-FROM-START  (old: lib/save-image.lisp:111, new: after:lib/cli-toplevel.lisp:2)
+  NOTE: redefining %CORE-TO-START  (old: lib/save-image.lisp:113, new: after:lib/cli-toplevel.lisp:3)
+  NOTE: redefining %CORE-SPACE-SIZE  (old: lib/save-image.lisp:115, new: after:lib/cli-toplevel.lisp:4)
+  NOTE: redefining %CORE-PAGE-BASE  (old: lib/save-image.lisp:117, new: after:lib/cli-toplevel.lisp:5)
+  NOTE: redefining %CORE-BITMAP-BASE  (old: lib/save-image.lisp:119, new: after:lib/cli-toplevel.lisp:6)
+  NOTE: redefining %CORE-HEAP-BASE  (old: lib/save-image.lisp:123, new: after:lib/cli-toplevel.lisp:12)
+  NOTE: redefining %CORE-RESTORE-WINDOW  (old: lib/save-image.lisp:350, new: after:lib/cli-toplevel.lisp:16)
+  NOTE: redefining %U32-VECTORS-P  (old: mvm/prelude.lisp:485, new: after:lib/cli-toplevel.lisp:34)
+  NOTE: redefining %F64-VECTORS-P  (old: mvm/prelude.lisp:493, new: after:lib/cli-toplevel.lisp:36)
+  NOTE: redefining %BULK-COPY  (old: mvm/prelude.lisp:756, new: mvm/native-bulk.lisp:15)
+  NOTE: redefining %BULK-COPY-U8  (old: mvm/prelude.lisp:734, new: mvm/native-bulk.lisp:19)
+  NOTE: redefining %FILL-WORDS  (old: mvm/prelude.lisp:858, new: mvm/native-bulk.lisp:23)
+  NOTE: redefining %FILL-U8  (old: mvm/prelude.lisp:778, new: mvm/native-bulk.lisp:27)
+  NOTE: redefining %BULK-COPY-U32  (old: mvm/prelude.lisp:803, new: mvm/native-bulk-u32.lisp:7)
+  NOTE: redefining %BULK-COPY-F32  (old: mvm/prelude.lisp:820, new: mvm/native-bulk-u32.lisp:12)
+  NOTE: redefining %FILL-U32  (old: mvm/prelude.lisp:840, new: mvm/native-bulk-u32.lisp:17)
+  NOTE: redefining %BULK-COPY-F64  (old: mvm/prelude.lisp:663, new: mvm/native-bulk-u32.lisp:33)
+  NOTE: redefining %FILL-F64  (old: mvm/prelude.lisp:681, new: mvm/native-bulk-u32.lisp:37)
+  NOTE: redefining %FILL-F32  (old: mvm/prelude.lisp:850, new: mvm/native-bulk-u32.lisp:48)
+  NOTE: redefining %FS-WRITE-PIXEL-ROWS  (old: mvm/cl-fileio.lisp:1639, new: mvm/native-pixels-x64.lisp:10)
+  NOTE: redefining %FS-PAGE-COPY  (old: mvm/cl-fileio.lisp:1609, new: mvm/native-pixels-x64.lisp:40)
+  NOTE: redefining %U32-RECT-UNIFORM-P  (old: mvm/cl-fileio.lisp:1677, new: mvm/native-pixels-x64.lisp:47)
+  NOTE: redefining %ADLER32-UPDATE  (old: mvm/cl-fileio.lisp:1744, new: mvm/native-pixels-x64.lisp:58)
+  NOTE: redefining %U32-TO-CPIXELS  (old: mvm/cl-fileio.lisp:1695, new: mvm/native-pixels-x64.lisp:66)
+  NOTE: redefining %FIXNUM-VECTOR-REBASE  (old: mvm/cl-fileio.lisp:1713, new: mvm/native-pixels-x64.lisp:72)
+  NOTE: redefining %AES-CTR-XOR  (old: mvm/cl-fileio.lisp:1727, new: mvm/native-pixels-x64.lisp:93)
+  NOTE: redefining %GHASH-UPDATE  (old: mvm/cl-fileio.lisp:1736, new: mvm/native-pixels-x64.lisp:106)
+  NOTE: redefining AP-SCHEDULER  (old: net/actors.lisp:549, new: net/hosted-actors-post.lisp:60)
+  NOTE: redefining SMP-INIT  (old: net/actors.lisp:277, new: net/hosted-actors-post.lisp:81)
+  NOTE: redefining %IRT-NS  (old: mvm/cl-fileio.lisp:4115, new: net/hosted-sync.lisp:469)
+  NOTE: redefining %IRUN-NS  (old: mvm/cl-fileio.lisp:4120, new: net/hosted-sync.lisp:473)
+  NOTE: redefining SLEEP  (old: mvm/cl-fileio.lisp:3951, new: net/hosted-sync.lisp:548)
+  NOTE: redefining WAKE-IDLE-AP  (old: net/actors.lisp:305, new: net/hosted-sync.lisp:845)
+  NOTE: redefining AP-SCHEDULER-BLOCKED  (old: net/actors.lisp:544, new: net/hosted-sync.lisp:857)
+  NOTE: redefining %RT-RESERVE  (old: mvm/prelude.lisp:3148, new: net/hosted-sync.lisp:1566)
+  NOTE: redefining %RT-OWN-ALLOC-BEGIN  (old: mvm/prelude.lisp:3156, new: net/hosted-sync.lisp:1601)
+  NOTE: redefining %RT-OWN-ALLOC-END  (old: mvm/prelude.lisp:3163, new: net/hosted-sync.lisp:1623)
+  NOTE: redefining %PUBLISH-FENCE  (old: mvm/prelude.lisp:1685, new: net/hosted-sync.lisp:1802)
+  NOTE: redefining %RT-ENTER-LOCKED  (old: mvm/prelude.lisp:3915, new: net/hosted-sync.lisp:1812)
+  NOTE: redefining %RT-LEAVE-LOCKED  (old: mvm/prelude.lisp:3917, new: net/hosted-sync.lisp:1868)
+  NOTE: redefining %RT-ABANDON  (old: mvm/prelude.lisp:3919, new: net/hosted-sync.lisp:1895)
+  NOTE: redefining %FS-IO-PAGE  (old: mvm/cl-fileio.lisp:57, new: net/hosted-sync.lisp:4118)
+  NOTE: redefining %CORE-EXTRA-ADDR  (old: lib/save-image.lisp:142, new: net/hosted-sync.lisp:4155)
+  NOTE: redefining %CORE-EXTRA-LEN  (old: lib/save-image.lisp:144, new: net/hosted-sync.lisp:4156)
+  NOTE: redefining %CORE-EXTRA-OK-P  (old: lib/save-image.lisp:146, new: net/hosted-sync.lisp:4158)
+  NOTE: redefining %CORE-GEOMETRY-OK-P  (old: lib/save-image.lisp:152, new: net/hosted-sync.lisp:4164)
+  NOTE: redefining %CORE-ADOPT-GEOMETRY  (old: lib/save-image.lisp:165, new: net/hosted-sync.lisp:4169)
+  NOTE: redefining %SOCK-ADDR-BUF  (old: net/hosted-sockets.lisp:51, new: net/hosted-sockets-post.lisp:220)
+  NOTE: redefining %SOCK-IO-BUF  (old: net/hosted-sockets.lisp:53, new: net/hosted-sockets-post.lisp:228)
+  NOTE: redefining %SOCK-IO-CAP  (old: net/hosted-sockets.lisp:55, new: net/hosted-sockets-post.lisp:236)
+  NOTE: redefining %FD-INPUT-READY-P  (old: mvm/cl-fileio.lisp:577, new: net/hosted-sockets-post.lisp:856)
+  NOTE: redefining %SOCK-CONNECT-FD  (old: net/hosted-sockets.lisp:119, new: net/hosted-sockets-post.lisp:1269)
+  NOTE: redefining %SOCK-WRITE  (old: net/hosted-sockets.lisp:120, new: net/hosted-sockets-post.lisp:1270)
+  NOTE: redefining %SOCK-READ  (old: net/hosted-sockets.lisp:121, new: net/hosted-sockets-post.lisp:1271)
+  NOTE: redefining %SYS-READ-RAW  (old: mvm/cl-fileio.lisp:363, new: net/hosted-sockets-post.lisp:1284)
+  NOTE: redefining %SYS-WRITE-RAW  (old: mvm/cl-fileio.lisp:374, new: net/hosted-sockets-post.lisp:1289)
+  NOTE: redefining SOCKET-ACCEPT  (old: net/hosted-sockets.lisp:327, new: net/hosted-sockets-post.lisp:1294)
+  NOTE: redefining UDP-RECVFROM  (old: net/hosted-sockets.lisp:298, new: net/hosted-sockets-post.lisp:1298)
+  NOTE: redefining %CORE-JIT-BUMP-SLOT  (old: lib/save-image.lisp:82, new: lib/save-image-x64.lisp:9)
+  NOTE: redefining %CORE-CONS-BITMAP-BASE  (old: lib/save-image.lisp:121, new: lib/save-image-x64.lisp:16)
+  NOTE: redefining %CORE-POST-RESTORE  (old: lib/save-image.lisp:611, new: net/hosted-ssh.lisp:278)
+  WARN: implicit global LAMBDA-LIST-KEYWORDS
+  NOTE: redefining IEEE-FLOAT-HI32  (old: mvm/compiler.lisp:5273, new: mvm/float-slot-overrides.lisp:44)
+  NOTE: redefining IEEE-FLOAT-LO32  (old: mvm/compiler.lisp:5276, new: mvm/float-slot-overrides.lisp:46)
+  NOTE: redefining IEEE-FLOAT-BITS  (old: mvm/compiler.lisp:5258, new: mvm/float-slot-overrides.lisp:48)
+  NOTE: redefining %LIT-BIGNUM-BIG-P  (old: mvm/compiler.lisp:5381, new: mvm/float-slot-overrides.lisp:118)
+  NOTE: redefining %LIT-BN-LO  (old: mvm/compiler.lisp:5385, new: mvm/float-slot-overrides.lisp:124)
+  NOTE: redefining %LIT-BN-HI  (old: mvm/compiler.lisp:5389, new: mvm/float-slot-overrides.lisp:130)
+  NOTE: redefining %LIT-BB-SIGN  (old: mvm/compiler.lisp:5393, new: mvm/float-slot-overrides.lisp:136)
+  NOTE: redefining %LIT-BB-NLIMBS  (old: mvm/compiler.lisp:5395, new: mvm/float-slot-overrides.lisp:140)
+  NOTE: redefining %LIT-BB-LIMB  (old: mvm/compiler.lisp:5400, new: mvm/float-slot-overrides.lisp:145)
+  WARN: implicit global *A64-PCREL*
+  WARN: implicit global *A64-TLS-WINDOW*
+  WARN: implicit global *A64-TLS-TSD-OFFSET*
+  WARN: implicit global *A64-TLS-TSD-TPIDR*
+  WARN: implicit global *AARCH64-JIT-ADRP-FIXUPS*
+  WARN: implicit global setq *AARCH64-JIT-MODE*
+  WARN: implicit global setq *AARCH64-FN-ALIGN-OFFSET*
+  WARN: implicit global setq *A64-JIT-PAGE-REJECT*
+  WARN: implicit global *AARCH64-LI-CONST-PATCHES*
+  WARN: implicit global *AARCH64-CALL-RELOCS*
+  WARN: implicit global *AARCH64-FN-ADDR-RELOCS*
+  WARN: implicit global *AARCH64-FN-ADDR-LOCAL-RELOCS*
+  WARN: implicit global *AARCH64-CALL-RELOC-NARGS*
+  NOTE: redefining COMPUTE-NAME-HASH  (old: mvm/compiler.lisp:5239, new: mvm/mvm-eval.lisp:6546)
+  NOTE: redefining NORMALIZE-NAME  (old: mvm/compiler.lisp:5405, new: mvm/mvm-eval.lisp:6598)
+  NOTE: redefining NAME-EQ  (old: mvm/compiler.lisp:6928, new: mvm/mvm-eval.lisp:6607)
+  NOTE: redefining %MEXP-MEMO-EPOCH  (old: mvm/compiler.lisp:7064, new: mvm/mvm-eval.lisp:6616)
+  NOTE: redefining %FORM-KEY  (old: mvm/compiler.lisp:7093, new: mvm/mvm-eval.lisp:6621)
+  NOTE: redefining %E2-CONST-REGISTER  (old: mvm/compiler.lisp:1580, new: mvm/mvm-eval.lisp:6643)
+  WARN: implicit global *FN-PREPACK-REQ*
+  WARN: implicit global setq *LINUX-X64-R14-OFFSET*
+  NOTE: redefining %DEFERRED-PACKAGE-HOOK  (old: mvm/cl-packages.lisp:490, new: after:mvm/translate-x64.lisp:38719)
+  NOTE: redefining %FORCE-DEFERRED-INSTALLS  (old: mvm/cl-packages.lisp:499, new: after:mvm/translate-x64.lisp:38731)
+  NOTE: redefining %DEFERRED-PENDING-P  (old: mvm/cl-packages.lisp:504, new: after:mvm/translate-x64.lisp:38738)
+  NOTE: redefining MACHINE-INSTANCE  (old: mvm/cl-fileio.lisp:3964, new: after:mvm/translate-x64.lisp:38960)
+  NOTE: redefining MACHINE-TYPE  (old: mvm/cl-fileio.lisp:3967, new: after:mvm/translate-x64.lisp:38963)
+  NOTE: redefining MACHINE-VERSION  (old: mvm/cl-fileio.lisp:3970, new: after:mvm/translate-x64.lisp:38966)
+  WARN: implicit global setq ARRAY-TOTAL-SIZE-LIMIT
+  WARN: implicit global setq ARRAY-DIMENSION-LIMIT
+  WARN: implicit global setq ARRAY-RANK-LIMIT
+  WARN: implicit global setq CHAR-CODE-LIMIT
+  NOTE: redefining %JIT-ENABLED-P  (old: mvm/mvm-eval.lisp:141, new: after:lib/runtime-backquote.lisp:207)
+  init-all-globals: 911 init thunks
+  static keywords: 876
+  static literal slots: 2100
+  FN ED-SCALAR-MULT: offset=8788296 len=1187 (net/crypto.lisp:1276)
+  FN ED-BASE-MULT: offset=8789483 len=366 (net/crypto.lisp:1291)
+  FN ED-ADD: offset=8784250 len=4046 (net/crypto.lisp:1232)
+  FN ED-DOUBLE: offset=8782476 len=1774 (net/crypto.lisp:1194)
+  FN USB-KEEPALIVE: offset=9135053 len=81 (net/hosted-ssh.lisp:73)
+  FN ED25519-SIGN-FAST: offset=8897677 len=599 (net/ssh.lisp:46)
+
+  === 32 unresolved calls to 18 functions (→ %%unresolved-fn @ offset 837793 → nil) ===
+      10 × SB-EXT::POSIX-GETENV
+       3 × MODUS.SSH::MKSYM
+       2 × SB-KERNEL::DOUBLE-FLOAT-LOW-BITS
+       2 × SB-KERNEL::DOUBLE-FLOAT-HIGH-BITS
+       2 × MODUS.SSH::SYMBOL-EQ
+       1 × MODUS-INT::A64-BUFFER-CODE
+       1 × MODUS-INT::A64-BUFFER-POSITION
+       1 × MODUS-INT::TRANSLATE-MVM-TO-AARCH64
+       1 × MODUS-INT::NET-HANDLE-TCP
+       1 × MODUS-INT::ICMP-HANDLE
+       1 × MODUS-INT::ARP-REPLY
+       1 × MODUS-INT::BUF-READ-U16-MEM
+       1 × MODUS.NET::NIC-RX-BUF
+       1 × MODUS.NET::NIC-RECEIVE
+       1 × MODUS-INT::IO-DELAY
+       1 × MODUS-INT::NET-ACTOR-MAIN
+       1 × MODUS-INT::TRY-ALLOC-OBJ
+       1 × MODUS-INT::DECOMPRESS
+  GC trampoline emitted, %GC-COLLECT wired
+  Handler-stack helpers emitted (push/pop)
+;; image sections: native 41839633, constant pool 3632832, NFN table 147016, source blob 8 bytes
+
+Wrote 46015565 bytes to /out/modus-linux-x64
+Usage: /out/modus-linux-x64 <script.lisp>
+AB: build done in 186857 ms; JIT arena used 4579 KB
+AB-OUTPUT /out/modus-linux-x64 46015565 bytes sha256 80b9a83ccb0ce76d5d6d353d398df403bd749229e376224eba3aca1f246763b6 (1998 ms)
+AB-MANIFEST 560 bytes sha256 6550d1b54c76f9d71234bdb168be530ad8c08bf64ce14bf73c376399d137ca83
+AB-REPORT-DATA bddbff779039fced0f16141f3ee72cff8460e4e91d84c31c33fcb2dd0befc01ccbd3414f455dd300f4fa98d10c86bc54246fb1cc0a93748dd18ce8987da536b3
+AB-REPORT asked the PSP in 63 ms
+AB-REPORT 1184 bytes, measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420
+AB-REPORT-STATUS ok
+AB-KEYSCAN   VMPCK0 at 1C020
+AB-KEYSCAN   VMPCK1 at 1C040
+AB-KEYSCAN   VMPCK2 at 1C060
+AB-KEYSCAN   VMPCK3 at 1C080
+AB-KEYSCAN scanned 2688 MB in 25056 ms
+AB-KEYSCAN scanned 2688 MB in 23955 ms
+AB-KEYSCAN keys VMPCK0 VMPCK1 VMPCK2 VMPCK3
+AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+AB-KEYSCAN all VMPCKs in RAM: 4 before the erase, 0 after
+AB-END
+VNET:PCI 0:3 ID=10411AF4
+VNET:CAP 2 BAR4 @00000000C0007000 +00001000 map=1
+VNET:CAP 4 BAR4 @00000000C0006000 +00001000 map=1
+VNET:CAP 3 BAR4 @00000000C0005000 +00001000 map=1
+VNET:CAP 1 BAR4 @00000000C0004000 +00001000 map=1
+VNET:COMMON=00000000C0004000 NOTIFY=C0007000 DEVCFG=C0006000 PT=0
+VNET:MMIO via GHCB
+VNET:FEAT=0000010330BF8024
+MAC:52:54:00:12:34:56
+VNET:Q=128/128 STATUS=0F
+VNET:OK
+AB-NET mac 525400123456 ip 10.0.2.15 port 8000
+AB-SERVING http on port 8000
+AB-HTTP GET / 539 bytes sent in 1996 ms (#1) retx 0 fast 0 rto-expiries 0 srtt 1996
+AB-HTTP GET /attest/manifest.txt 681 bytes sent in 1 ms (#2) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/memmap.txt 198 bytes sent in 0 ms (#3) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/report-status.txt 122 bytes sent in 0 ms (#4) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/report.bin 1306 bytes sent in 0 ms (#5) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /out/modus-linux-x64 46015691 bytes sent in 5757 ms (#6) retx 11 fast 6 rto-expiries 5 srtt 1
+AB-HTTP POST /attest/manifest.txt 108 bytes sent in 1 ms (#7) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP PUT /attest/manifest.txt 108 bytes sent in 0 ms (#8) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP DELETE /attest/manifest.txt 108 bytes sent in 0 ms (#9) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP PATCH /attest/manifest.txt 108 bytes sent in 0 ms (#10) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP HEAD /attest/manifest.txt 108 bytes sent in 0 ms (#11) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP OPTIONS /attest/manifest.txt 108 bytes sent in 1 ms (#12) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP CONNECT /attest/manifest.txt 108 bytes sent in 0 ms (#13) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP TRACE /attest/manifest.txt 108 bytes sent in 0 ms (#14) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP EVAL /attest/manifest.txt 108 bytes sent in 1 ms (#15) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP get /attest/manifest.txt 108 bytes sent in 0 ms (#16) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /build/recipe.sexp 113 bytes sent in 1 ms (#17) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /modus/lib/bare-build-host.lisp 126 bytes sent in 0 ms (#18) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/../build/recipe.sexp 113 bytes sent in 0 ms (#19) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /out/../modus/vessel.pin 112 bytes sent in 0 ms (#20) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /image/natrium/src/sha256.lisp 125 bytes sent in 0 ms (#21) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET //build/recipe.sexp 113 bytes sent in 0 ms (#22) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/%2e%2e/build/recipe.sexp 127 bytes sent in 0 ms (#23) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /(snp-attestation-report) 120 bytes sent in 0 ms (#24) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/ 102 bytes sent in 0 ms (#25) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /out 98 bytes sent in 0 ms (#26) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/report.bin/../../build/repos.txt 111 bytes sent in 0 ms (#27) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 3098 bytes sent in 2 ms (#28) retx 0 fast 0 rto-expiries 0 srtt 2
+AB-HTTP GET /attest/manifest.txt x 117 bytes sent in 0 ms (#29) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET / 539 bytes sent in 1995 ms (#30) retx 0 fast 0 rto-expiries 0 srtt 1995

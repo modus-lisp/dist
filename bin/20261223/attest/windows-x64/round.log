@@ -1,0 +1,76 @@
+== release /mnt/data-fast/claude/lts-builder/round-lts/work/release.tar 29112320 bytes, H 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+== target windows-x64; HOST_DATA given: 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307; expect build
+== builder measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420, guest RAM 2688 MB
+== qemu pid 3250865 (host CPUs 96-127,224-255), results on 127.0.0.1:39541
+== guest stopped waiting after 268 s
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: blob   e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002c81820 kernel 0000000002c71820
+stage0-builder: RAM: 00000000000a4f0c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: PCI 00:03.0 10411af4 BAR01=c0000000 BAR04=c0004000
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2002657788 uptime 22020 ms
+AB-MEMMAP status=0 entries=2 (ExitBootServices tries 0, last GetMemoryMap status 0)
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2924 ms
+AB-HOST-DATA 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+AB-INPUTS 29112320 bytes sha256 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307 (1784 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 977 files, 28352279 bytes from the input archive (uptime 26792 ms)
+AB-TARGET windows-x64
+AB: building mvm/build-win64-cli.lisp
+AB: build done in 184854 ms; JIT arena used 4614 KB
+AB-OUTPUT /out/modus-windows-x64.exe 46984704 bytes sha256 f75f69dd112080fb70c6b3f698dd24a5f3a034b0ff568764f75ff7035f1705fe (2040 ms)
+AB-MANIFEST 575 bytes sha256 4f6f27f6b2c64330389357fda7142f0581d33c1be9553c87a11023ac0be45b8e
+AB-REPORT-DATA 015c1473ea2b88d6ab1b0081eb4c36186665128586a10bc6c53f21b029588e0a34a4fb9e5b9bc5f8fe92d6b37b9ef3f7102be4258798bc0ff9cedba399ddcd10
+AB-REPORT asked the PSP in 49 ms
+AB-REPORT 1184 bytes, measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420
+AB-REPORT-STATUS ok
+AB-KEYSCAN   VMPCK0 at 1C020
+AB-KEYSCAN   VMPCK1 at 1C040
+AB-KEYSCAN   VMPCK2 at 1C060
+AB-KEYSCAN   VMPCK3 at 1C080
+AB-KEYSCAN scanned 2688 MB in 24436 ms
+AB-KEYSCAN scanned 2688 MB in 23967 ms
+AB-KEYSCAN keys VMPCK0 VMPCK1 VMPCK2 VMPCK3
+AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+AB-KEYSCAN all VMPCKs in RAM: 4 before the erase, 0 after
+AB-END
+AB-NET mac 525400123456 ip 10.0.2.15 port 8000
+AB-SERVING http on port 8000
+== report status: ok
+== fetched /out/modus-windows-x64.exe 46984704 bytes in 2808 ms
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 2ac795c254f8a1aa381aa35deaf732355425bce9
+inputs 29112320 sha256:1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+host-data 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+target windows-x64
+script mvm/build-win64-cli.lisp
+env MODUS_SOURCE_COMMIT=d05ff4c8a65bfd11a10f063d516bdb3c2ecf40dc
+env MODUS_BUILD_ID=218496844
+env MODUS_WIN64_OUT=/out/modus-windows-x64.exe
+output /out/modus-windows-x64.exe 46984704 sha256:f75f69dd112080fb70c6b3f698dd24a5f3a034b0ff568764f75ff7035f1705fe
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == windows-x64
+== /out/modus-windows-x64.exe: fetched bytes match the manifest
+== modus-windows-x64.exe == SBCL's build (f75f69dd112080fb70c6b3f698dd24a5f3a034b0ff568764f75ff7035f1705fe)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    measurement == the builder's: yes  (0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    VERDICT PASS
+PASS

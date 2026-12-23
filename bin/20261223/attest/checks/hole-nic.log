@@ -1,0 +1,39 @@
+qemu pid 3251908 port 42679 H caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222 host-data caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+guest reached [b'AB-SERVING'] after 266 s; forms typed so far 0 bytes in 85
+index lists 5 files: /attest/manifest.txt /attest/memmap.txt /attest/report-status.txt /attest/report.bin /out/modus-linux-x64
+  GET /attest/manifest.txt                     200, the index's bytes
+  GET /attest/memmap.txt                       200, the index's bytes
+  GET /attest/report-status.txt                200, the index's bytes
+  GET /attest/report.bin                       200, the index's bytes
+  GET /out/modus-linux-x64                     200, the index's bytes
+  POST    -> HTTP/1.0 405 Method Not 
+  PUT     -> HTTP/1.0 405 Method Not 
+  DELETE  -> HTTP/1.0 405 Method Not 
+  PATCH   -> HTTP/1.0 405 Method Not 
+  HEAD    -> HTTP/1.0 405 Method Not 
+  OPTIONS -> HTTP/1.0 405 Method Not 
+  CONNECT -> HTTP/1.0 405 Method Not 
+  TRACE   -> HTTP/1.0 405 Method Not 
+  EVAL    -> HTTP/1.0 405 Method Not 
+  get     -> HTTP/1.0 405 Method Not 
+  GET b'/build/recipe.sexp'                    -> HTTP/1.0 404 Not Found
+  GET b'/modus/lib/bare-build-host.lisp'       -> HTTP/1.0 404 Not Found
+  GET b'/attest/../build/recipe.sexp'          -> HTTP/1.0 404 Not Found
+  GET b'/out/../modus/vessel.pin'              -> HTTP/1.0 404 Not Found
+  GET b'/image/natrium/src/sha256.lisp'        -> HTTP/1.0 404 Not Found
+  GET b'//build/recipe.sexp'                   -> HTTP/1.0 404 Not Found
+  GET b'/attest/%2e%2e/build/recipe.sexp'      -> HTTP/1.0 404 Not Found
+  GET b'/(snp-attestation-report)'             -> HTTP/1.0 404 Not Found
+  GET b'/attest/'                              -> HTTP/1.0 404 Not Found
+  GET b'/out'                                  -> HTTP/1.0 404 Not Found
+  GET b'/attest/report.bin/../../build/repos.txt' -> HTTP/1.0 404 Not Found
+  GET b'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA' -> HTTP/1.0 404 Not Found
+  GET b'/attest/manifest.txt\x00x'             -> HTTP/1.0 404 Not Found
+  a 70 KB request -> dropped
+typing at COM1 for 60 more seconds
+forms typed at COM1: 1 ; bytes the host got into COM1: 85
+no forged report came back
+PSP requests the guest made: ['AB-HOST-DATA', 'AB-REPORT asked']
+key scan: AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+guest alive at the end: True
+PASS

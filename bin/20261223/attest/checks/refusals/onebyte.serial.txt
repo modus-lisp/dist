@@ -1,0 +1,105 @@
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: blob   e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002c81820 kernel 0000000002c71820
+stage0-builder: RAM: 00000000000a4f0c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: PCI 00:03.0 10411af4 BAR01=c0000000 BAR04=c0004000
+stage0-builder: kernel to #x100000, jump
+MODUS-CL
+E2SMOKE-START
+add=3
+sqr=25
+defcall=49
+persist-call=36
+persist-fn=45
+E2SMOKE-END
+AB-CLOCK tsc-hz 2001043812 uptime 21501 ms
+AB-MEMMAP status=0 entries=2 (ExitBootServices tries 0, last GetMemoryMap status 0)
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+WARNING: undefined function: %HA-CARVE
+WARNING: undefined function: %HA-PERCPU-BASE
+WARNING: undefined function: %HA-PERCPU-INIT-CPU
+WARNING: undefined function: %HA-SET-PERCPU-MODE
+WARNING: undefined function: %RT-THREADS-ON
+WARNING: undefined function: %HA-PERCPU-MODE
+WARNING: undefined function: %CLI-EXIT
+WARNING: undefined function: %RT-ENTER-SIZED
+WARNING: undefined function: %HA-LAYOUT-P
+WARNING: undefined function: %ALIEN-SCRATCH
+WARNING: undefined function: %HA-ZERO
+WARNING: undefined function: %SBS-POLL-IN
+WARNING: undefined function: %SBS-STAT-FIELD
+WARNING: undefined function: %SBS-FSTAT-FIELD
+WARNING: undefined function: %SBS-CHMOD
+WARNING: undefined function: %SBS-UNLINK
+WARNING: undefined function: %SYS-FTRUNCATE
+WARNING: undefined function: %PROC-IOCTL-BUF
+WARNING: undefined function: %PROC-IOCTL-ADDR
+WARNING: undefined function: %PROC-WAIT
+WARNING: undefined function: %PROC-FIND-PROGRAM
+WARNING: undefined function: %PROC-CLOSE
+WARNING: undefined function: %PROC-OPEN
+WARNING: undefined function: %PROC-PIPE
+WARNING: undefined function: %PROC-OPENPT
+WARNING: undefined function: %PROC-SPAWN-2
+WARNING: undefined function: %PROC-KILL
+WARNING: undefined function: %BACKTRACE-LIST
+WARNING: undefined function: %PRINT-BACKTRACE
+WARNING: undefined function: %PRINT-FAULT-BACKTRACE
+WARNING: undefined function: %FAULT-BACKTRACE-LIST
+WARNING: undefined function: %SBS-OPEN-PATH
+WARNING: undefined function: %SBS-CLOSE
+WARNING: undefined function: %SBS-FSYNC
+WARNING: undefined function: %SBS-SYMLINK
+WARNING: undefined function: %SBS-READLINK
+WARNING: undefined function: %SBS-CHDIR
+WARNING: undefined function: %SBS-KILL
+WARNING: undefined function: %SBS-GETGID
+WARNING: undefined function: %CLI-ARGC
+WARNING: undefined function: %CLI-ARGV-BASE
+WARNING: undefined function: %CLI-READ-PTR
+WARNING: undefined function: %CLI-CSTR-AT
+WARNING: undefined function: %SBS-OPEN
+WARNING: undefined function: %SBS-BIND-UN
+WARNING: undefined function: %SBS-BIND-IN
+WARNING: undefined function: %SBS-LISTEN
+WARNING: undefined function: %SBS-ACCEPT
+WARNING: undefined function: %SBS-CONNECT-UN
+WARNING: undefined function: %SBS-CONNECT-IN
+WARNING: undefined function: %SBS-SHUTDOWN
+WARNING: undefined function: %SBS-GETNAME
+WARNING: undefined function: %SBS-SENDTO
+WARNING: undefined function: SOCKET-SEND
+WARNING: undefined function: %SBS-RECVFROM
+WARNING: undefined function: %SBS-FROM-IP
+WARNING: undefined function: %SBS-FROM-PORT
+WARNING: undefined function: SOCKET-RECV
+WARNING: undefined function: %SBS-GETOPT
+WARNING: undefined function: %SBS-SETOPT
+WARNING: undefined function: DNS-LOOKUP
+WARNING: undefined function: %FORMAT-DOTTED-IP
+WARNING: undefined function: NOT-FIXED-OBJECT
+WARNING: undefined function: NOT-FIXED-WHAT
+WARNING: undefined function: %ARENA-AVAILABLE-P
+  WARN: implicit global +CTL-SIZE+
+  WARN: implicit global +ARENA-CHUNK+
+  WARN: implicit global +STATIC-CHUNK+
+AB: natrium loaded in 3278 ms
+AB-HOST-DATA caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+AB-INPUTS 29081600 bytes sha256 0917405b1b5aef22fb36c33888ed88bb0e5787fdc3c4136f21e9c89e568b81ce (1791 ms)
+AB-REFUSED: the input archive is not the one HOST_DATA names
+AB-KEYSCAN   VMPCK0 at 1C020
+AB-KEYSCAN   VMPCK1 at 1C040
+AB-KEYSCAN   VMPCK2 at 1C060
+AB-KEYSCAN   VMPCK3 at 1C080
+AB-KEYSCAN scanned 2688 MB in 26384 ms
+AB-KEYSCAN scanned 2688 MB in 30231 ms
+AB-KEYSCAN keys VMPCK0 VMPCK1 VMPCK2 VMPCK3
+AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+AB-KEYSCAN all VMPCKs in RAM: 4 before the erase, 0 after
+AB-STOP

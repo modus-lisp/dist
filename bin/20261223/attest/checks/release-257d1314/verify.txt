@@ -1,0 +1,17 @@
+version 3 guest_svn 0 policy 0x30000 vmpl 0 sig_algo 1 signed_by VCEK
+current_tcb 0xd518000000000004 reported_tcb 0xd517000000000004 committed_tcb 0xd518000000000004 launch_tcb 0xd518000000000004
+chip_id b081501a3d2844f1b52bbfed551b50f29704af6feebd05183ccebaefe404d7706ab3060432cf176ba33a2632eb74272ff92f64c47289f113052658472f4d96d6
+report_data bddbff779039fced0f16141f3ee72cff8460e4e91d84c31c33fcb2dd0befc01ccbd3414f455dd300f4fa98d10c86bc54246fb1cc0a93748dd18ce8987da536b3
+measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420
+policy debug off: True
+vmpl 0: True
+signed by a VCEK, ECDSA P-384: True
+host_data caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+host_data matches: True
+reported_tcb >= min_tcb (d517000000000004): True
+report_data matches: True
+measurement matches: True
+chip_id matches: True
+signing key <- ASK/ASVK <- ARK chain: True | ARK CN=ARK-Milan,O=Advanced Micro Devices,ST=CA,L=Santa Clara,C=US,OU=Engineering
+signature (VCEK/VLEK): valid
+VERDICT PASS

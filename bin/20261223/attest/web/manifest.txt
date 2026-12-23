@@ -1,0 +1,13 @@
+modus-attested-build 2
+builder measured-by-launch 2ac795c254f8a1aa381aa35deaf732355425bce9
+inputs 29112320 sha256:1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+host-data 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+target web
+script mvm/build-web.lisp
+env MODUS_SOURCE_COMMIT=d05ff4c8a65bfd11a10f063d516bdb3c2ecf40dc
+env MODUS_BUILD_ID=218496844
+env MODUS_NO_JIT=1
+env MODUS_WEB_OUT=/out/modus.mvmw
+output /out/modus.mvmw 17680747 sha256:01397db3df04621ccb2fb93401ffac64d24a1b6ede088d63480bbea6bf7a39a0
+result ok
+end

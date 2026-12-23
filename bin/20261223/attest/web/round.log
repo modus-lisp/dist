@@ -1,0 +1,77 @@
+== release /mnt/data-fast/claude/lts-builder/round-lts/work/release.tar 29112320 bytes, H 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+== target web; HOST_DATA given: 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307; expect build
+== builder measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420, guest RAM 2688 MB
+== qemu pid 3250913 (host CPUs 96-127,224-255), results on 127.0.0.1:55171
+== guest stopped waiting after 253 s
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: blob   e5b03501d7a42e71299d7a89e04932622216423aa6d3368b19dd6abdb33ff885
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002c81820 kernel 0000000002c71820
+stage0-builder: RAM: 00000000000a4f0c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: PCI 00:03.0 10411af4 BAR01=c0000000 BAR04=c0004000
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2002095796 uptime 22603 ms
+AB-MEMMAP status=0 entries=2 (ExitBootServices tries 0, last GetMemoryMap status 0)
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2969 ms
+AB-HOST-DATA 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+AB-INPUTS 29112320 bytes sha256 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307 (1786 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 977 files, 28352279 bytes from the input archive (uptime 27425 ms)
+AB-TARGET web
+AB: building mvm/build-web.lisp
+AB: build done in 169388 ms; JIT arena used 4514 KB
+AB-OUTPUT /out/modus.mvmw 17680747 bytes sha256 01397db3df04621ccb2fb93401ffac64d24a1b6ede088d63480bbea6bf7a39a0 (769 ms)
+AB-MANIFEST 556 bytes sha256 6ec20f0f8d083933a3202b238c161f342b5375eedcad9e43846537e47a3dde11
+AB-REPORT-DATA 955418abf9352754979c8352f64057515d1b300e3fa46059987620ace876b050ad4f4500ed06ae0cf1a1641d9e23fa0962a6d76c6b50bf0ce24f7c28de277910
+AB-REPORT asked the PSP in 50 ms
+AB-REPORT 1184 bytes, measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420
+AB-REPORT-STATUS ok
+AB-KEYSCAN   VMPCK0 at 1C020
+AB-KEYSCAN   VMPCK1 at 1C040
+AB-KEYSCAN   VMPCK2 at 1C060
+AB-KEYSCAN   VMPCK3 at 1C080
+AB-KEYSCAN scanned 2688 MB in 24421 ms
+AB-KEYSCAN scanned 2688 MB in 24040 ms
+AB-KEYSCAN keys VMPCK0 VMPCK1 VMPCK2 VMPCK3
+AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+AB-KEYSCAN all VMPCKs in RAM: 4 before the erase, 0 after
+AB-END
+AB-NET mac 525400123456 ip 10.0.2.15 port 8000
+AB-SERVING http on port 8000
+== report status: ok
+== fetched /out/modus.mvmw 17680747 bytes in 987 ms
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 2ac795c254f8a1aa381aa35deaf732355425bce9
+inputs 29112320 sha256:1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+host-data 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+target web
+script mvm/build-web.lisp
+env MODUS_SOURCE_COMMIT=d05ff4c8a65bfd11a10f063d516bdb3c2ecf40dc
+env MODUS_BUILD_ID=218496844
+env MODUS_NO_JIT=1
+env MODUS_WEB_OUT=/out/modus.mvmw
+output /out/modus.mvmw 17680747 sha256:01397db3df04621ccb2fb93401ffac64d24a1b6ede088d63480bbea6bf7a39a0
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == web
+== /out/modus.mvmw: fetched bytes match the manifest
+== modus.mvmw == SBCL's build (01397db3df04621ccb2fb93401ffac64d24a1b6ede088d63480bbea6bf7a39a0)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    measurement == the builder's: yes  (0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    VERDICT PASS
+PASS

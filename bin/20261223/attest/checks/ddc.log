@@ -1,0 +1,4 @@
+sbcl: builder 5dfe79280e6f936f0f655a542db3ad313bb62a1626f29e22b5b0d5115b15a1dc (489 s)
+ccl: builder 5dfe79280e6f936f0f655a542db3ad313bb62a1626f29e22b5b0d5115b15a1dc (145 s)
+abcl: builder 5dfe79280e6f936f0f655a542db3ad313bb62a1626f29e22b5b0d5115b15a1dc (703 s)
+PASS: sbcl ccl abcl

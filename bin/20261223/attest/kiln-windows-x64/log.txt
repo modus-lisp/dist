@@ -1,0 +1,34 @@
+AB-CLOCK tsc-hz 2001907799 uptime 22256 ms
+AB-MEMMAP status=0 entries=2 (ExitBootServices tries 0, last GetMemoryMap status 0)
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2933 ms
+AB-HOST-DATA 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307
+AB-INPUTS 29112320 bytes sha256 1d7383a036f7a7d287cac5f73ffddb4c506c68ea61c9a82cfce84b5c00f35307 (1785 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 977 files, 28352279 bytes from the input archive (uptime 27036 ms)
+AB-TARGET kiln-windows-x64
+AB: building mvm/build-kiln-windows.lisp
+AB: build done in 204270 ms; JIT arena used 4793 KB
+AB-OUTPUT /out/modus-kiln-windows-x64.exe 56772287 bytes sha256 4312005066d73a9ab39fc7d5d159443ecca1b73738a684c4cb2cd74e83f2b9b6 (2492 ms)
+AB-MANIFEST 639 bytes sha256 19d981eeb5efd980ed7cc56444ff3293c25261b3995f5e1a59f468a991f61541
+AB-REPORT-DATA db1fd4899401841b337b4ec3b3648808c2a7221f16bd64084350c9a6d56a4672f39322a2712cc64c16155079c79977adc9b07981c7c0d2fab2840f5c48c32a99
+AB-REPORT asked the PSP in 56 ms
+AB-REPORT 1184 bytes, measurement 0ae8c9ddbf4450ea10b5b16836c260f4603fd2004d6839268239354328ea8f07e36ea8bde10c62080b3a5c3b48e1b420
+AB-REPORT-STATUS ok
+AB-KEYSCAN   VMPCK0 at 1C020
+AB-KEYSCAN   VMPCK1 at 1C040
+AB-KEYSCAN   VMPCK2 at 1C060
+AB-KEYSCAN   VMPCK3 at 1C080
+AB-KEYSCAN scanned 2688 MB in 24450 ms
+AB-KEYSCAN scanned 2688 MB in 23973 ms
+AB-KEYSCAN keys VMPCK0 VMPCK1 VMPCK2 VMPCK3
+AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+AB-KEYSCAN all VMPCKs in RAM: 4 before the erase, 0 after
+AB-END
+AB-NET mac 525400123456 ip 10.0.2.15 port 8000
+AB-SERVING http on port 8000
+AB-HTTP GET /attest/manifest.txt 760 bytes sent in 1 ms (#1) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/report-status.txt 122 bytes sent in 0 ms (#2) retx 0 fast 0 rto-expiries 0 srtt 1
