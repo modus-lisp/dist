@@ -1,0 +1,12 @@
+modus-attested-build 2
+builder measured-by-launch 8ca1cbc962e9b523d941b27c72833253f3b81cab
+inputs 29245440 sha256:fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+host-data fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+target macos-arm64
+script ../vessel/host/build/build-macos-cli.lisp
+env MODUS_SOURCE_COMMIT=8ca1cbc962e9b523d941b27c72833253f3b81cab
+env MODUS_BUILD_ID=147463356
+env MODUS_MACOS_OUT=/out/modus-macos-arm64
+output /out/modus-macos-arm64 41187696 sha256:934d5d775d49d18921a4fc154eef8c6dc06df7c99fe33b966850dcb90f47fd4f
+result ok
+end

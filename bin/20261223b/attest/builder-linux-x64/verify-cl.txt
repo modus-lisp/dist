@@ -1,0 +1,9 @@
+cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+measurement == the builder's: yes  (95781e9ab7293d90c0e1b37539390c191e4298f8b82bb3b35577cfa2143ac42b719e4309bbe237002db813508abc41c0)
+host_data == H (SHA-256 of the release archive), not zero: yes  (fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784)
+report_data == SHA-512(manifest): yes
+chip_id == CHIP_ID: yes
+policy debug off: yes
+vmpl 0: yes
+reported_tcb >= d517000000000004: yes  (04000000000017d5)
+VERDICT PASS

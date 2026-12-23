@@ -1,0 +1,14 @@
+modus-attested-build 2
+builder measured-by-launch 8ca1cbc962e9b523d941b27c72833253f3b81cab
+inputs 29245440 sha256:fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+host-data fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+target kiln-windows-x64
+script mvm/build-kiln-windows.lisp
+env MODUS_SOURCE_COMMIT=8ca1cbc962e9b523d941b27c72833253f3b81cab
+env MODUS_BUILD_ID=147463356
+env MODUS_BUILDER=1
+env MODUS_NARROW_STRINGS=1
+env MODUS_KILN_OUT=/out/modus-kiln-windows-x64.exe
+output /out/modus-kiln-windows-x64.exe 52491967 sha256:0de4e8b39cc5561cd4f42f2d719256db17c3a4ee51eef6e5fe0daa3cb6331a9d
+result ok
+end

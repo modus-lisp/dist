@@ -152,11 +152,12 @@ says what that does and does not prove.  That release also adds `modus-linux-arm
 `modus.mvmw`, the web image.  `20261222` replaces its arm64 programs, whose threads crash.
 `20261223` is the first release from the long-lived builder: one builder and one launch measurement
 for every release, the release's source named by its SHA-256 in each report's HOST_DATA.  It has no
-zip (the zip was never attested).
+zip (the zip was never attested).  `20261223b` replaces its builder with one that compiles each release
+with the release's own compiler, so one builder and measurement serve later releases too.
 
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
-Latest: [`bin/20261223/`](bin/20261223/).
+Latest: [`bin/20261223b/`](bin/20261223b/).
 
 ### The desk as a bootable disk (proof of concept)
 

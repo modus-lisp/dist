@@ -1,0 +1,12 @@
+modus-attested-build 2
+builder measured-by-launch 8ca1cbc962e9b523d941b27c72833253f3b81cab
+inputs 29245440 sha256:fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+host-data fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+target linux-arm64
+script mvm/build-aarch64-cli.lisp
+env MODUS_SOURCE_COMMIT=8ca1cbc962e9b523d941b27c72833253f3b81cab
+env MODUS_BUILD_ID=147463356
+env MODUS_CLI_OUT=/out/modus-linux-arm64
+output /out/modus-linux-arm64 35793844 sha256:763aadf6474d4f04d8f20318ee1fe0705fe0b961c7437673617127dd9cc38683
+result ok
+end

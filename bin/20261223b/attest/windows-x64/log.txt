@@ -1,0 +1,34 @@
+AB-CLOCK tsc-hz 2001467806 uptime 21897 ms
+AB-MEMMAP status=0 entries=2 (ExitBootServices tries 0, last GetMemoryMap status 0)
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2512 ms
+AB-HOST-DATA fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784
+AB-INPUTS 29245440 bytes sha256 fdf87398eecea33b32d339b1f73b751dc6913e201f5737186a119b3789c20784 (1652 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 979 files, 28478646 bytes from the input archive (uptime 26125 ms)
+AB-TARGET windows-x64
+AB: building mvm/build-win64-cli.lisp
+AB: build done in 428604 ms; JIT arena used 30160 KB
+AB-OUTPUT /out/modus-windows-x64.exe 43482112 bytes sha256 25bd7db97249a8940d7ae14bd4915faa560fcc9c13c7666d6320fb5dad72d8ac (1800 ms)
+AB-MANIFEST 575 bytes sha256 8c01f75825288387d5bc79d5e5a3910ce388bd6ca34e01f934bbecb866d337e8
+AB-REPORT-DATA 0d8a72d373748bf46641362c21afd8a42b48e1593e7deb21897b9e22a8a27e8ccf74541935491aabb86aff0c36f8407c10a14196cd8783ffda89c912dae0da5d
+AB-REPORT asked the PSP in 75 ms
+AB-REPORT 1184 bytes, measurement 95781e9ab7293d90c0e1b37539390c191e4298f8b82bb3b35577cfa2143ac42b719e4309bbe237002db813508abc41c0
+AB-REPORT-STATUS ok
+AB-KEYSCAN   VMPCK0 at 1C020
+AB-KEYSCAN   VMPCK1 at 1C040
+AB-KEYSCAN   VMPCK2 at 1C060
+AB-KEYSCAN   VMPCK3 at 1C080
+AB-KEYSCAN scanned 2688 MB in 23511 ms
+AB-KEYSCAN scanned 2688 MB in 23057 ms
+AB-KEYSCAN keys VMPCK0 VMPCK1 VMPCK2 VMPCK3
+AB-KEYSCAN VMPCK0 in RAM: 1 before the erase, 0 after
+AB-KEYSCAN all VMPCKs in RAM: 4 before the erase, 0 after
+AB-END
+AB-NET mac 525400123456 ip 10.0.2.15 port 8000
+AB-SERVING http on port 8000
+AB-HTTP GET /attest/manifest.txt 696 bytes sent in 0 ms (#1) retx 0 fast 0 rto-expiries 0 srtt 1
+AB-HTTP GET /attest/report-status.txt 122 bytes sent in 0 ms (#2) retx 0 fast 0 rto-expiries 0 srtt 1

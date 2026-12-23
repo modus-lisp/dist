@@ -1,5 +1,10 @@
 # modus 20261223: one attested builder for many releases
 
+> **Superseded by [`20261223b`](../20261223b/).**  This release's attestations are sound, but its
+> builder compiles a release with its own compiler, so it reproduces SBCL only for releases whose
+> compiler matches its own.  `20261223b`'s builder loads each release's compiler from source; use
+> its builder and measurement for later releases.
+
 Source: `modus-lisp/modus` commit `d05ff4c8a65bfd11a10f063d516bdb3c2ecf40dc` (on `main`, merged as `85f19498`).
 Build ID `218496844` (`$((16#d05ff4c))`).  Builder: modus `2ac795c254f8a1aa381aa35deaf732355425bce9`
 (the commit before; `d05ff4c8` changes only `docs/`, so the builder's image source is the release's).

@@ -1,0 +1,12 @@
+modus-attested-build 2
+builder measured-by-launch 8ca1cbc962e9b523d941b27c72833253f3b81cab
+inputs 29081600 sha256:caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+host-data caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+target linux-x64
+script mvm/build-generic-cli.lisp
+env MODUS_SOURCE_COMMIT=257d131433b8d4df33dd768d5c6950f6c218c263
+env MODUS_BUILD_ID=39309617
+env MODUS_CLI_OUT=/out/modus-linux-x64
+output /out/modus-linux-x64 45973613 sha256:d6245a825d655830bf0ae783c8740faa8f93233dda1acddb8392767bbcd5caee
+result ok
+end
