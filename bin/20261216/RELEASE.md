@@ -1,5 +1,10 @@
 # modus release 2026-12-16: the first attested release
 
+> **Threads are broken in this release's two arm64 programs.**  `modus-linux-arm64` and
+> `modus-macos-arm64` usually crash or hang when a program starts a thread.  Use
+> [`20261222`](../20261222/) instead; it fixes this and is attested the same way.  The x86-64
+> programs, the web image and the zip's Linux and Windows programs are not affected.
+
 Source: `modus-lisp/modus` commit `c398bd4f736e0dc36af13085f2d9dd49e95a0dc9`.  Build ID `205097940` (`$((16#c398bd4))`).
 
 Each of the eight programs below was built inside an AMD SEV-SNP confidential VM, by a bare-metal

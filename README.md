@@ -145,11 +145,11 @@ them.  Since `20261128` there are two more:
 Since `20261216` every program is attested: built in an AMD SEV-SNP confidential VM by a bare-metal
 modus, with a CPU-signed report under `attest/`.  `attest/verify.sh` checks them, and `RELEASE.md`
 says what that does and does not prove.  That release also adds `modus-linux-arm64` and
-`modus.mvmw`, the web image.
+`modus.mvmw`, the web image.  `20261222` replaces its arm64 programs, whose threads crash.
 
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
-Latest: [`bin/20261216/`](bin/20261216/).
+Latest: [`bin/20261222/`](bin/20261222/).
 
 ### The desk as a bootable disk (proof of concept)
 
