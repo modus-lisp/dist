@@ -1,5 +1,12 @@
 # modus 20261224: the builder is hardened against its own host
 
+> **Corrected 2026-12-24, after another review.  The programs and reports are unchanged.**
+> **Update your modus checkout before checking any release**: the earlier `release-verify.sh` could
+> probably have been made to run commands by a maliciously prepared copy of a release (this one is safe
+> to check).  Step 3 below used a script that did not tie its result to the reports' measurement; the
+> new one does.  That review did not finish the low-level guest code (stage 0, memory, exceptions,
+> keys), so that part has had one independent reviewer, not two.
+
 > **This release replaces `20261223` and `20261223b`, which are withdrawn.**  Their builders have the
 > holes described under "What changed", and their measurements are revoked in modus's
 > `scripts/release-pins.txt`: the verifier refuses any report made under them.  Take the programs here.
@@ -86,10 +93,12 @@ git clone https://github.com/modus-lisp/modus     # a current checkout
 modus/scripts/release-verify.sh DIR 20261224      # DIR: this directory, downloaded
 ```
 
-The measurement and H it trusts are in the checkout's `scripts/release-pins.txt`; nothing in this
-directory is believed.  It needs `sha256sum`, `sha512sum`, `curl` and python3 with `cryptography`; with
-`sev-snp-measure` it also works the measurement out of `attest/stage0.rom`.  For every program it checks
-the file against its manifest, the manifest against the report, and the report against AMD's root.
+The measurement and H it trusts are in the checkout's `scripts/release-pins.txt`.  Nothing in this
+directory is believed, **but the checkout is**: step 1 is as good as your copy of the modus repository,
+whose commits are not signed.  Steps 2 and 3 replace that trust with your own work: they remake H and the
+measurement from source.  It needs python3 with `cryptography`, and the network for AMD's
+certificates; with `sev-snp-measure` it also works the measurement out of `attest/stage0.rom`.  It does
+not check this file, `SHA256SUMS`, `attest/checks/` or the builder image.
 
 **2. The archive is the source you audited.**
 
@@ -102,18 +111,17 @@ sha256sum OUT.tar                           # == H
 **3. The builder is what its source says** (about 25 minutes for three compilers):
 
 ```sh
-mkdir modus; git archive 9bf290ff | tar -x -C modus     # vessel af2d462f and natrium d0b1b4c8 beside it
-cd modus; SOURCE_COMMIT=9bf290ffc9b4140468ade5a992c9bda1ace026b2 \
-EXPECT=8eb5ef695adb48396d1e870a8c419aa35e55ecfcdfa5af086b485b86026f6255 \
-BLOBS=b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1 \
-  scripts/ddc-builder.sh WORK
+# modus-src/modus from 9bf290ff, with vessel af2d462f and natrium d0b1b4c8 beside it
+mkdir -p modus-src/modus; git -C modus archive 9bf290ff | tar -x -C modus-src/modus
+TREE=$PWD/modus-src/modus SOURCE_COMMIT=9bf290ffc9b4140468ade5a992c9bda1ace026b2 \
+  modus/scripts/ddc-builder.sh WORK        # the script from a current checkout
 ```
 
-SBCL 2.2.9, CCL 1.12.2 and ABCL 1.9.2 each compile the builder, its entry shim (which holds the
-stop routine and the cryptography) and stage 0; all three give the same 39,862,272 bytes, the same shim and
-the same ROM (`attest/checks/ddc.log`).  `attest/checks/ddc-coverage.log` shows that these are the shipped
-bytes: from each compiler's own files, the blob, the ROM and the measurement come out as above; and one
-constant changed in the cryptography, the stop routine or stage 0 is caught.
+SBCL 2.2.9, CCL 1.12.2 and ABCL 1.9.2 each compile the builder, its entry shim (which holds the stop
+routine and the cryptography) and stage 0.  From each compiler's own output the script puts the blob
+together, builds stage 0 for it and works out the measurement, which must be `30b7f65c...`.  All three
+give it, and the same bytes throughout.  That rules out a backdoor in one of the compilers.  It does not
+rule out malice in the source all three compile, or in the small Python tools that join the blob.
 
 **4. Without trusting AMD.**  Every program is byte-identical to SBCL's build of `9bf290ff`
 (`sbcl --dynamic-space-size 16384 --script SCRIPT` from the archive's `modus/`, `MODUS_FASL=0` and
@@ -176,6 +184,9 @@ from here) and `release-verify-test.log` (the same directory altered in various 
 - **Stop, stall or starve the guest.**  It gets no report, or no results.
 - **Give it nothing, or garbage.**  A wrong archive is refused; a failed request gives no report.
 - **Change the results after the guest wrote them.**  The report no longer matches, and the check fails.
+- **Watch from the other hardware thread, or time the caches.**  The machine runs two threads per core (SMT;
+  the reports say so).  The requests to the security processor are written not to depend on the key; the
+  rest of the builder is not written that way.
 - **Watch the encrypted memory.  This is open.**  The same data at the same address always encrypts to the
   same bytes, and a host that stops the guest after every instruction can compare them (the attack published
   as CipherLeaks).  The key's working copies are in memory while a request is sealed, and nothing here
