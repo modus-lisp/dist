@@ -1,20 +1,15 @@
 # modus 20261223b: the builder compiles with the release's compiler
 
-> **Two notes, 2026-12-24, from a review of the builder.**
+> **WITHDRAWN 2026-12-24: do not rely on this release's attestations against the machine that made them.**
+> A review found that this builder acts on exceptions its host injects, and that a host could
+> influence what its launch firmware concluded about running under SEV-SNP.  Either might let a
+> hostile host obtain a report the builder did not mean to make.  Nobody has shown an attack, and we
+> know of no forged report, but the report cannot rule it out, so the builder's measurement is
+> revoked: modus's verifier now refuses it.
 >
-> **Check this release with the verifier in a modus checkout, not with one that came with it**:
-> `modus/scripts/release-verify.sh DIR 20261223b`.  The `attest/verify.sh` shipped here read the
-> measurement and the archive hash it trusted from this same directory, so an altered copy of the
-> release naming the withdrawn builder of `20261222` would have passed it.  The release itself is
-> unchanged and passes the new verifier, which takes both from the modus repository.
->
-> **What the attestation does not yet rule out: a host that injects exceptions.**  The builder's #VC
-> exception handler acts on what the hypervisor tells it without checking that the interrupted
-> instruction could have caused it (the class of attack published as WeSee, IEEE S&P 2024).  A host
-> able to mount it could plausibly obtain a report the builder did not mean to make.  We have not
-> demonstrated it, and it is far from typing a line at a serial port, but the CPU's report should
-> not be read as proof against such a host.  A builder that closes this is being made.  That the
-> programs are SBCL's bytes for this source does not depend on it.
+> The programs were byte-identical to SBCL's build of the source commit below, which does not depend
+> on the attestation.  A copy you have that matches `SHA256SUMS` is the program built from that source.
+> Use [`20261224`](../20261224/), whose builder closes both holes.  `attest/` stays as the record.
 
 Source: `modus-lisp/modus` commit `8ca1cbc962e9b523d941b27c72833253f3b81cab` (on `main`).
 Build ID `147463356` (`$((16#8ca1cbc))`).  Builder: modus `8ca1cbc9` itself (made from a clean

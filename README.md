@@ -146,6 +146,10 @@ them.  Since `20261128` there are two more:
 so their attestations could be forged by anyone with access to the attesting CPU (their RELEASE.md
 says exactly what that means).  Their programs are removed; their `attest/` stays as the record.
 
+**`20261223` and `20261223b` are withdrawn too**: a review found ways a hostile host might have
+influenced their builders.  No attack is known, but their builders are revoked, their programs are
+removed, and `20261224` replaces them.
+
 Since `20261216` every program is attested: built in an AMD SEV-SNP confidential VM by a bare-metal
 modus, with a CPU-signed report under `attest/`.  modus's `scripts/release-verify.sh DIR RELEASE` checks them, and `RELEASE.md`
 says what that does and does not prove.  That release also adds `modus-linux-arm64` and
