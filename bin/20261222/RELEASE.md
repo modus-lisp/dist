@@ -14,7 +14,7 @@
 >
 > The programs are withdrawn.  Their bytes were byte-identical to SBCL's build of the source commit
 > below, which does not depend on the attestation, so a copy you already have and that matches
-> `SHA256SUMS` is the program built from that source; but use [`20261223`](../20261223/), built by
+> `SHA256SUMS` is the program built from that source; but use [`20261224`](../20261224/), built by
 > a builder with no REPL that asks the CPU for exactly two reports and then erases its keys.
 > `attest/` stays as the record.
 
