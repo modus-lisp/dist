@@ -1,0 +1,19 @@
+ok    none: result ok, /attest/log.txt /attest/manifest.txt /attest/report-status.txt /out/x.bin
+ok    no-output: result failed no output /out/x.bin, /attest/log.txt /attest/manifest.txt /attest/report-status.txt
+ok    error: result failed the build went wrong, /attest/log.txt /attest/manifest.txt /attest/report-status.txt /out/x.bin
+ok    exhaust: result failed heap exhausted: an allocation does not fit after a full collection, /attest/log.txt /attest/manifest.txt /attest/report-status.txt /out/x.bin
+ok    big: result ok, /attest/log.txt /attest/manifest.txt /attest/report-status.txt /out/x.bin
+ab-results: no done marker
+ok    too-big: 118489088 bytes refused, no done marker
+ok    wild: GUEST-STOPPED: exception 0e stack 0000000000000000 0000000005f7afd9 cr2 0000007000000000; keys, and RAM from 1 MB up to 00000000af000000 zeroed
+ab-results: no done marker
+ok    unknown-target: AB-REFUSED: the recipe has no target "nonesuch"
+ab-results: no done marker
+ok    no-target: AB-REFUSED: the host names no target (opt/modus/target)
+ab-results: no done marker
+ok    no-inputs: AB-REFUSED: the host offers no opt/modus/inputs
+ab-results: no done marker
+ok    oversize: AB-REFUSED: the input archive is 134218240 bytes; the slot holds 134217728
+ok    changed-blob: stage 0 did not run it
+PASS
+rc=0

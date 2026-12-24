@@ -1,0 +1,117 @@
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: blob   b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002611c10 kernel 0000000002601c10
+stage0-builder: RAM: 00000000000a557c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: kernel to #x100000, jump
+MODUS-CL
+E2SMOKE-START
+add=3
+sqr=25
+defcall=49
+persist-call=36
+persist-fn=45
+E2SMOKE-END
+AB-CLOCK tsc-hz 2000000000 uptime 24737 ms
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+WARNING: undefined function: %HA-CARVE
+WARNING: undefined function: %HA-PERCPU-BASE
+WARNING: undefined function: %HA-PERCPU-INIT-CPU
+WARNING: undefined function: %HA-SET-PERCPU-MODE
+WARNING: undefined function: %RT-THREADS-ON
+WARNING: undefined function: %HA-PERCPU-MODE
+WARNING: undefined function: %CLI-EXIT
+WARNING: undefined function: %RT-ENTER-SIZED
+WARNING: undefined function: %HA-LAYOUT-P
+WARNING: undefined function: %SERIAL-BYTE
+WARNING: undefined function: %ALIEN-SCRATCH
+WARNING: undefined function: %HA-ZERO
+WARNING: undefined function: %SBS-POLL-IN
+WARNING: undefined function: %SBS-STAT-FIELD
+WARNING: undefined function: %SBS-FSTAT-FIELD
+WARNING: undefined function: %SBS-CHMOD
+WARNING: undefined function: %SBS-UNLINK
+WARNING: undefined function: %SYS-FTRUNCATE
+WARNING: undefined function: %PROC-IOCTL-BUF
+WARNING: undefined function: %PROC-IOCTL-ADDR
+WARNING: undefined function: %PROC-WAIT
+WARNING: undefined function: %PROC-FIND-PROGRAM
+WARNING: undefined function: %PROC-CLOSE
+WARNING: undefined function: %PROC-OPEN
+WARNING: undefined function: %PROC-PIPE
+WARNING: undefined function: %PROC-OPENPT
+WARNING: undefined function: %PROC-SPAWN-2
+WARNING: undefined function: %PROC-KILL
+WARNING: undefined function: %BACKTRACE-LIST
+WARNING: undefined function: %PRINT-BACKTRACE
+WARNING: undefined function: %PRINT-FAULT-BACKTRACE
+WARNING: undefined function: %FAULT-BACKTRACE-LIST
+WARNING: undefined function: %SBS-OPEN-PATH
+WARNING: undefined function: %SBS-CLOSE
+WARNING: undefined function: %SBS-FSYNC
+WARNING: undefined function: %SBS-SYMLINK
+WARNING: undefined function: %SBS-READLINK
+WARNING: undefined function: %SBS-CHDIR
+WARNING: undefined function: %SBS-KILL
+WARNING: undefined function: %SBS-GETGID
+WARNING: undefined function: %CLI-ARGC
+WARNING: undefined function: %CLI-ARGV-BASE
+WARNING: undefined function: %CLI-READ-PTR
+WARNING: undefined function: %CLI-CSTR-AT
+WARNING: undefined function: %SBS-OPEN
+WARNING: undefined function: %SBS-BIND-UN
+WARNING: undefined function: %SBS-BIND-IN
+WARNING: undefined function: %SBS-LISTEN
+WARNING: undefined function: %SBS-ACCEPT
+WARNING: undefined function: %SBS-CONNECT-UN
+WARNING: undefined function: %SBS-CONNECT-IN
+WARNING: undefined function: %SBS-SHUTDOWN
+WARNING: undefined function: %SBS-GETNAME
+WARNING: undefined function: %SBS-SENDTO
+WARNING: undefined function: SOCKET-SEND
+WARNING: undefined function: %SBS-RECVFROM
+WARNING: undefined function: %SBS-FROM-IP
+WARNING: undefined function: %SBS-FROM-PORT
+WARNING: undefined function: SOCKET-RECV
+WARNING: undefined function: %SBS-GETOPT
+WARNING: undefined function: %SBS-SETOPT
+WARNING: undefined function: DNS-LOOKUP
+WARNING: undefined function: %FORMAT-DOTTED-IP
+WARNING: undefined function: NOT-FIXED-OBJECT
+WARNING: undefined function: NOT-FIXED-WHAT
+WARNING: undefined function: %ARENA-AVAILABLE-P
+  WARN: implicit global +CTL-SIZE+
+  WARN: implicit global +ARENA-CHUNK+
+  WARN: implicit global +STATIC-CHUNK+
+AB: natrium loaded in 3171 ms
+AB-HOST-DATA 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+AB-INPUTS 29245440 bytes sha256 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 (1926 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 979 files, 28477535 bytes from the input archive (uptime 31771 ms)
+AB-REFUSED: the recipe has no target "nonesuch"
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 14961 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 13307 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-STOP

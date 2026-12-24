@@ -1,0 +1,20 @@
+      QEMU: preload: system event 6, GHCB MSR 0xb100
+      QEMU: preload: system event 6, GHCB MSR 0xb100
+PASS the release ROM runs the payload
+      QEMU: preload: CPUID page COUNT was 29, launched with 0: ret 0, firmware error 0
+PASS count-0: the PSP launched it, stage 0 stopped (running), silent
+      QEMU: preload: CPUID page COUNT was 29, launched with 29: ret 0, firmware error 0
+      QEMU: preload: system event 6, GHCB MSR 0xb100
+      QEMU: preload: system event 6, GHCB MSR 0xb100
+PASS count-as-is (29): the preload alone changes nothing
+      QEMU: preload: CPUID page COUNT was 29, launched with 65: ret -1, firmware error 22
+      QEMU: qemu-system-x86_64: SNP_LAUNCH_UPDATE ret=-5 fw_error=22 'Invalid parameter'
+      QEMU: qemu-system-x86_64: SEV-SNP: CPUID validation failed due to count mismatch, provided: 29, expected: 65
+PASS count-65: the PSP refused the launch
+      QEMU: preload: system event 6, GHCB MSR 0xaa100
+      QEMU: preload: system event 6, GHCB MSR 0xaa100
+PASS no-cbit-work: the C-bit check terminated it, set A code 0A, silent
+      QEMU: preload: the CPU shut down
+PASS no-cbit: silent, over
+PASS
+rc=0

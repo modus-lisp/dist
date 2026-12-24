@@ -1,0 +1,48 @@
+== release /mnt/data-fast/claude/round-9bf290ff/round/work/release.tar 29245440 bytes, H 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+== target linux-x64; HOST_DATA given: 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30; expect refuse
+== builder measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf, guest RAM 2800 MB
+== qemu pid 2076485 (host CPUs 96-127,224-255)
+== guest stopped waiting after 62 s
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: blob   b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002611c10 kernel 0000000002601c10
+stage0-builder: RAM: 00000000000a557c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 24706 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2925 ms
+AB-HOST-DATA 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+AB-INPUTS 29245440 bytes sha256 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 (1926 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 979 files, 28477535 bytes from the input archive (uptime 31492 ms)
+AB-REFUSED: the host names no target (opt/modus/target)
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 14929 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12392 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-STOP
+== refused: AB-REFUSED: the host names no target (opt/modus/target)
+== stopped (halted for good)
+== no build, no report over a manifest
+== no results in the shared region
+PASS

@@ -1,0 +1,91 @@
+== release /mnt/data-fast/claude/round-9bf290ff/round/work/release.tar 29245440 bytes, H 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+== target kiln-windows-x64; HOST_DATA given: 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30; expect build
+== builder measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf, guest RAM 2800 MB
+== qemu pid 2086388 (host CPUs 96-127,224-255)
+== guest stopped waiting after 538 s
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: blob   b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002611c10 kernel 0000000002601c10
+stage0-builder: RAM: 00000000000a557c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 24736 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2887 ms
+AB-HOST-DATA 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+AB-INPUTS 29245440 bytes sha256 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 (1785 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 979 files, 28477535 bytes from the input archive (uptime 31197 ms)
+AB-TARGET kiln-windows-x64
+AB: building mvm/build-kiln-windows.lisp
+AB: build done in 469934 ms; JIT arena used 30601 KB
+AB-OUTPUT /out/modus-kiln-windows-x64.exe 51410623 bytes sha256 c9f194f6fe3a43665e720fd7240445f6bdb139fd34efd2d8abfc4b992f5db98e (2098 ms)
+AB-MANIFEST 639 bytes sha256 f60e2a535dbfb54b001bbb7ed0c071b8abafdbdb0b116f8d1b563d97d8816ca0
+AB-REPORT-DATA 29ca2cb1d18d1ef4d1db616207091d8c58fef637db14ba756ab5d994f05c77e4a84874096c18d014876fc664fe1983602df63bd807121f22d3599374025b5203
+AB-REPORT asked the PSP in 39 ms
+AB-REPORT 1184 bytes, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+AB-REPORT-STATUS ok
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12039 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 11422 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 51433472 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 261 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 9bf290ffc9b4140468ade5a992c9bda1ace026b2
+inputs 29245440 sha256:1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+host-data 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+target kiln-windows-x64
+script mvm/build-kiln-windows.lisp
+env MODUS_SOURCE_COMMIT=9bf290ffc9b4140468ade5a992c9bda1ace026b2
+env MODUS_BUILD_ID=163522831
+env MODUS_BUILDER=1
+env MODUS_NARROW_STRINGS=1
+env MODUS_KILN_OUT=/out/modus-kiln-windows-x64.exe
+output /out/modus-kiln-windows-x64.exe 51410623 sha256:c9f194f6fe3a43665e720fd7240445f6bdb139fd34efd2d8abfc4b992f5db98e
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == kiln-windows-x64
+== /out/modus-kiln-windows-x64.exe: the bytes match the manifest
+== modus-kiln-windows-x64.exe == SBCL's build (c9f194f6fe3a43665e720fd7240445f6bdb139fd34efd2d8abfc4b992f5db98e)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS

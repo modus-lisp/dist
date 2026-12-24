@@ -1,0 +1,29 @@
+wrote /mnt/data-fast/claude/round-9bf290ff/round/work/release.tar 29245440 bytes
+== 06:06:22 release archive 29245440 bytes, H 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 (modus 9bf290ffc9b4140468ade5a992c9bda1ace026b2)
+== 06:06:23 SBCL reference linux-x64: pid 2076194
+== 06:06:23 SBCL reference windows-x64: pid 2076206
+== 06:06:23 SBCL reference macos-arm64: pid 2076218
+== 06:06:23 SBCL reference linux-arm64: pid 2076231
+== 06:06:23 SBCL reference web: pid 2076244
+== 06:06:23 SBCL reference builder-linux-x64: pid 2076257
+== 06:06:23 SBCL reference builder-windows-x64: pid 2076271
+== 06:06:23 SBCL reference kiln-windows-x64: pid 2076283
+== 06:09:21 linux-x64: guest round pid 2086149
+== 06:09:21 windows-x64: guest round pid 2086167
+== 06:09:21 macos-arm64: guest round pid 2086183
+== 06:09:21 linux-arm64: guest round pid 2086193
+== 06:09:21 web: guest round pid 2086208
+== 06:09:21 builder-linux-x64: guest round pid 2086217
+== 06:09:21 builder-windows-x64: guest round pid 2086229
+== 06:09:21 kiln-windows-x64: guest round pid 2086247
+release round: modus 9bf290ffc9b4140468ade5a992c9bda1ace026b2, archive H 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+linux-x64              PASS
+windows-x64            PASS
+macos-arm64            PASS
+linux-arm64            PASS
+web                    PASS
+builder-linux-x64      PASS
+builder-windows-x64    PASS
+kiln-windows-x64       PASS
+before publishing, scripts/release-pins.txt needs: release NAME 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+rc=0

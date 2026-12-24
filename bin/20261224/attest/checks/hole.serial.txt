@@ -1,0 +1,576 @@
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: blob   b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002611c10 kernel 0000000002601c10
+stage0-builder: RAM: 00000000000a557c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: kernel to #x100000, jump
+MODUS-CL
+E2SMOKE-START
+add=3
+sqr=25
+defcall=49
+persist-call=36
+persist-fn=45
+E2SMOKE-END
+AB-CLOCK tsc-hz 2000000000 uptime 21181 ms
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+WARNING: undefined function: %HA-CARVE
+WARNING: undefined function: %HA-PERCPU-BASE
+WARNING: undefined function: %HA-PERCPU-INIT-CPU
+WARNING: undefined function: %HA-SET-PERCPU-MODE
+WARNING: undefined function: %RT-THREADS-ON
+WARNING: undefined function: %HA-PERCPU-MODE
+WARNING: undefined function: %CLI-EXIT
+WARNING: undefined function: %RT-ENTER-SIZED
+WARNING: undefined function: %HA-LAYOUT-P
+WARNING: undefined function: %SERIAL-BYTE
+WARNING: undefined function: %ALIEN-SCRATCH
+WARNING: undefined function: %HA-ZERO
+WARNING: undefined function: %SBS-POLL-IN
+WARNING: undefined function: %SBS-STAT-FIELD
+WARNING: undefined function: %SBS-FSTAT-FIELD
+WARNING: undefined function: %SBS-CHMOD
+WARNING: undefined function: %SBS-UNLINK
+WARNING: undefined function: %SYS-FTRUNCATE
+WARNING: undefined function: %PROC-IOCTL-BUF
+WARNING: undefined function: %PROC-IOCTL-ADDR
+WARNING: undefined function: %PROC-WAIT
+WARNING: undefined function: %PROC-FIND-PROGRAM
+WARNING: undefined function: %PROC-CLOSE
+WARNING: undefined function: %PROC-OPEN
+WARNING: undefined function: %PROC-PIPE
+WARNING: undefined function: %PROC-OPENPT
+WARNING: undefined function: %PROC-SPAWN-2
+WARNING: undefined function: %PROC-KILL
+WARNING: undefined function: %BACKTRACE-LIST
+WARNING: undefined function: %PRINT-BACKTRACE
+WARNING: undefined function: %PRINT-FAULT-BACKTRACE
+WARNING: undefined function: %FAULT-BACKTRACE-LIST
+WARNING: undefined function: %SBS-OPEN-PATH
+WARNING: undefined function: %SBS-CLOSE
+WARNING: undefined function: %SBS-FSYNC
+WARNING: undefined function: %SBS-SYMLINK
+WARNING: undefined function: %SBS-READLINK
+WARNING: undefined function: %SBS-CHDIR
+WARNING: undefined function: %SBS-KILL
+WARNING: undefined function: %SBS-GETGID
+WARNING: undefined function: %CLI-ARGC
+WARNING: undefined function: %CLI-ARGV-BASE
+WARNING: undefined function: %CLI-READ-PTR
+WARNING: undefined function: %CLI-CSTR-AT
+WARNING: undefined function: %SBS-OPEN
+WARNING: undefined function: %SBS-BIND-UN
+WARNING: undefined function: %SBS-BIND-IN
+WARNING: undefined function: %SBS-LISTEN
+WARNING: undefined function: %SBS-ACCEPT
+WARNING: undefined function: %SBS-CONNECT-UN
+WARNING: undefined function: %SBS-CONNECT-IN
+WARNING: undefined function: %SBS-SHUTDOWN
+WARNING: undefined function: %SBS-GETNAME
+WARNING: undefined function: %SBS-SENDTO
+WARNING: undefined function: SOCKET-SEND
+WARNING: undefined function: %SBS-RECVFROM
+WARNING: undefined function: %SBS-FROM-IP
+WARNING: undefined function: %SBS-FROM-PORT
+WARNING: undefined function: SOCKET-RECV
+WARNING: undefined function: %SBS-GETOPT
+WARNING: undefined function: %SBS-SETOPT
+WARNING: undefined function: DNS-LOOKUP
+WARNING: undefined function: %FORMAT-DOTTED-IP
+WARNING: undefined function: NOT-FIXED-OBJECT
+WARNING: undefined function: NOT-FIXED-WHAT
+WARNING: undefined function: %ARENA-AVAILABLE-P
+  WARN: implicit global +CTL-SIZE+
+  WARN: implicit global +ARENA-CHUNK+
+  WARN: implicit global +STATIC-CHUNK+
+AB: natrium loaded in 2959 ms
+AB-HOST-DATA 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+AB-INPUTS 29245440 bytes sha256 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 (1796 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 979 files, 28477535 bytes from the input archive (uptime 27719 ms)
+AB-TARGET linux-x64
+AB: building mvm/build-generic-cli.lisp
+WARNING: undefined function: %CLI-EXIT
+WARNING: undefined function: %SBS-GETCWD
+WARNING: undefined function: %SBS-CHDIR
+WARNING: undefined function: %PROC-OPEN
+WARNING: undefined function: %PROC-PIPE
+WARNING: undefined function: %PROC-FIND-PROGRAM
+WARNING: undefined function: %PROC-SPAWN-2
+WARNING: undefined function: %PROC-SPAWN
+WARNING: undefined function: %PROC-CLOSE
+WARNING: undefined function: %PROC-DRAIN
+WARNING: undefined function: %PROC-WAIT
+WARNING: undefined function: %PROC-KILL
+  WARN: implicit global *IGNORES*
+  WARN: implicit global *IGNORES*
+  WARN: implicit global *POSIX-ARGV*
+Loading MVM system...
+  WARN: implicit global setq *TARGET-HAS-FPD-P*
+  WARN: implicit global *TLS-WINDOW*
+  WARN: implicit global *MVM-EVAL-RUNTIME-P*
+  WARN: implicit global *CONSTANTS*
+  WARN: implicit global *CURRENT-FUNCTION-NAME*
+  WARN: implicit global *KERNEL-GLOBAL-NAMES*
+  WARN: implicit global *INIT-GLOBALS-UNGUARDED*
+  WARN: implicit global *IRA-NAME*
+  WARN: implicit global *TARGET-HAS-FPD-P*
+  WARN: implicit global *KERNEL-GLOBAL-NAMES*
+  WARN: implicit global *STL-SELF-COUNT*
+  WARN: implicit global *TAIL-CALL-MARK*
+  WARN: implicit global *TAIL-CALL-FORMS*
+  WARN: implicit global *CATCH-ACTIVE*
+  WARN: implicit global *SHALLOW-THREAD-GATE*
+  WARN: implicit global *VI-ST-OPS*
+  WARN: implicit global *VI-UMOV-OPS*
+  WARN: implicit global *FPD-HOISTED*
+  WARN: implicit global *CATCH-ACTIVE*
+  WARN: implicit global *E2-GF-NAME-MEMO*
+  WARN: implicit global *ARITH-TRUST*
+  WARN: implicit global *KERNEL-FN-NAMES*
+  WARN: implicit global *%UNINTERNED-FN-KEYS*
+  WARN: implicit global setq *CURRENT-CONDITION*
+  WARN: implicit global +A64-XZR+
+  WARN: implicit global *AARCH64-GC-NATIVE-MCGC*
+  WARN: implicit global setq *AARCH64-X28-LOAD-PATCH-OFFSET*
+  WARN: implicit global *UEFI-VERBOSE*
+  WARN: implicit global *UEFI-STEP-NAMES*
+  WARN: implicit global *X64-JIT-MODE*
+  WARN: implicit global *X64-STW*
+  WARN: implicit global *FN-PREPACK-REQ*
+  WARN: implicit global *RISCV-64-BIT*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RV-JMPBUF-ADDR*
+  WARN: implicit global *RV-GC-COLLECTOR-OFFSET*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *RISCV-LINUX-MODE*
+  WARN: implicit global *AARCH64-JIT-ADRP-FIXUPS*
+  WARN: implicit global *JIT-LINKAGE-CELLS*
+  WARN: implicit global *AARCH64-GC-NATIVE-MCGC*
+  WARN: implicit global *FN-PREPACK-REQ*
+  WARN: implicit global *PPC-BRANCH14-SITES*
+  WARN: implicit global *PPC-BRANCH14-OVERFLOW*
+  WARN: implicit global *PPC-GC-LABEL*
+  WARN: implicit global *PPC-HSTACK-PUSH-SLOW-LABEL*
+  WARN: implicit global *PPC-HSTACK-POP-EXT-LABEL*
+  WARN: implicit global *PPC-EXHAUSTED-LABEL*
+  WARN: implicit global +PPC-R26+
+  WARN: implicit global +PPC-R27+
+  WARN: implicit global *I386-LINUX-MODE*
+  WARN: implicit global setq *I386-JMPBUF-ADDR*
+  WARN: implicit global setq *I386-LONGJMP-SCRATCH-ADDR*
+  WARN: implicit global setq *I386-HSTACK-DEPTH-ADDR*
+  WARN: implicit global *I386-HOSTED-HSTACK-BASE*
+  WARN: implicit global setq *I386-HSTACK-BASE-ADDR*
+  WARN: implicit global setq *I386-HSTACK-MAX-DEPTH*
+  WARN: implicit global setq *I386-LAST-STORE*
+  WARN: implicit global *I386-OFFSET-NAMES*
+  WARN: implicit global *68K-BOOT-TAIL-POS*
+  WARN: implicit global *68K-COLD-BODIES*
+  WARN: implicit global *68K-COLD-STUB-HOMES*
+  WARN: implicit global *68K-BRANCH-DISTANCES*
+  WARN: implicit global *68K-BOOT-TAIL-POS*
+  WARN: implicit global *68K-BOOT-TAIL-POS*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-LABEL-MAP*
+  WARN: implicit global setq *68K-SKIP-TO*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-LABEL-MAP*
+  WARN: implicit global setq *68K-SKIP-TO*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-LABEL-MAP*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-UNIMPL-OPCODES*
+  WARN: implicit global *68K-BYTECODE*
+  WARN: implicit global *68K-MAC-GETC-LABEL*
+  WARN: implicit global *68K-MAC-SERVICE-LABEL*
+  WARN: implicit global *68K-SKIP-TO*
+  WARN: implicit global *68K-CAR-LABEL*
+  WARN: implicit global *68K-CDR-LABEL*
+  WARN: implicit global *68K-CONS-LABEL*
+  WARN: implicit global *68K-BARRIER-LABEL*
+  WARN: implicit global *68K-ALLOC-OBJ-LABEL*
+  WARN: implicit global *68K-BARRIER-A0-LABEL*
+  WARN: implicit global *68K-LABEL-MAP*
+  WARN: implicit global *68K-SUBTAG-LABEL*
+  WARN: implicit global *68K-GC-LABEL*
+  WARN: implicit global *68K-ARRAY-LEN-LABEL*
+  WARN: implicit global setq *68K-PAGED-TABLE-REFS*
+  WARN: implicit global *68K-PAGED-TABLE-REFS*
+  WARN: implicit global *ARM32-CL-BARE*
+  WARN: implicit global *ARM32-SHARED*
+  WARN: implicit global *ARM32-LINUX-MODE*
+  WARN: implicit global *ARM32-LINUX-MODE*
+  WARN: implicit global *ARM32-UNIMPL-OPCODES*
+  WARN: implicit global *ARM32-LINUX-MODE*
+  WARN: implicit global *ARM32-CL-CLOCK*
+  WARN: implicit global *ARM32-CONS-LABEL*
+  WARN: implicit global *ARM32-CONS-STUBS-ON*
+  WARN: implicit global *ARM32-ARRAY-LEN-LABEL*
+  WARN: implicit global *ARM32-SUBTAG-LABEL*
+  WARN: implicit global *ARM32-GC-LABEL*
+  WARN: implicit global *ARM32-EXHAUSTED-LABEL*
+  WARN: implicit global *ARM32-GC-LABEL*
+  WARN: implicit global *ARM32-CONS-LABEL*
+  WARN: implicit global *ARM32-LINUX-MODE*
+  WARN: implicit global *ARM32-LINUX-MODE*
+  WARN: implicit global *ARM32-NATIVE-TIER*
+  WARN: implicit global *ARM32-EXPORT-MARKER-OFFSET*
+  WARN: implicit global *EMBED-SOURCE-BLOB*
+;; check-fixed-addresses (load): 265 entries, 0 overlaps, 30 sanctioned, 137/161 constants bound and checked
+;;   sanctioned sharing (near-misses by design, see :REASON):
+;;     mv-values <-> gc-scratch-historic  [x64-hosted x64-bare a64-hosted a64-bare rv64-hosted rv32-hosted ppc-hosted i386-hosted i386-bare arm32-hosted 68k-hosted 68k-bare 68k-mac web]
+;;     tls-self <-> fault-diag  [x64-hosted x64-bare a64-bare i386-bare]
+;;     clos-debug-budget <-> x64-bare-rescue-rip  [x64-bare]
+;;     gc-region-table <-> a64-gc-stats  [a64-bare]
+;;     gc-region-table <-> a64-jit-bump  [a64-bare]
+;;     gc-region-table <-> core-cursor-slot  [a64-bare]
+;;     rv-bare-uart <-> gv-cache-root  [rv-bare]
+;;     rv-bare-uart <-> gv-cache-guard  [rv-bare]
+;;     rv-bare-uart <-> static-literal-root  [rv-bare]
+;;     arm32-bare-device-space <-> gv-cache-root  [arm32-bare]
+;;     arm32-bare-device-space <-> gv-cache-guard  [arm32-bare]
+;;     arm32-bare-device-space <-> static-literal-root  [arm32-bare]
+;;     dirent-buf-page <-> 68k-core-header  [68k-hosted]
+;;     argv-arena <-> 68k-profile-counters  [68k-hosted]
+WARNING: undefined function: MODUS-INT:%IMAGE-TLS-WIDTH-P
+WARNING: undefined function: MODUS-INT:%REG-PKG-ALIST-PUT
+WARNING: undefined function: MODUS-INT:%REG-PKG-ALIST-GET
+WARNING: undefined function: MODUS-INT:%U32-VECTORS-P
+WARNING: undefined function: MODUS-INT:%F64-VECTORS-P
+WARNING: undefined function: MODUS-INT:%BASE-STRINGS-ONLY-P
+WARNING: undefined function: MODUS-INT:%STRING32-STRINGS-P
+WARNING: undefined function: MODUS-INT:%NARROW-COPY
+WARNING: undefined function: MODUS-INT:SET-MACRO-FUNCTION
+WARNING: undefined function: MODUS-INT:%MVM-ON-MAIN-THREAD-P
+WARNING: undefined function: MODUS-INT:%KERNEL-HOME-PKG-P
+WARNING: undefined function: MODUS-INT:%REG-SYM-PKG-OBJ
+WARNING: undefined function: MODUS-INT:%CL-SYM-P
+WARNING: undefined function: MODUS-INT:%CL-SYM-PACKAGE
+WARNING: undefined function: MODUS-INT:%PKG-NAME
+WARNING: undefined function: MODUS-INT:%RUNTIME-BORN-PKG-P
+WARNING: undefined function: MODUS-INT:%CL-SYM-NAME
+WARNING: undefined function: MODUS-INT:%KERNEL-SHADOW-KEY
+WARNING: undefined function: MODUS-INT:%SYM-HASH
+WARNING: undefined function: MODUS-INT:%ANY-RUNTIME-BORN-PKG-P
+WARNING: undefined function: MODUS-INT:%PKG-P
+WARNING: undefined function: MODUS-INT:%KERNEL-GLOBAL-SHADOW-P
+WARNING: undefined function: MODUS-INT:%RT-ENTER
+WARNING: undefined function: MODUS-INT:%RT-LEAVE
+WARNING: undefined function: MODUS-INT:%RAW-MACRO-EXPANDER
+WARNING: undefined function: MODUS-INT:%INTERP-CLOSURE-P
+WARNING: undefined function: MODUS-INT:%CALL-INTERP-CLOSURE
+WARNING: undefined function: MODUS-INT:%FUNCTION-ARITY
+WARNING: undefined function: MODUS-INT::%STRIP-LEADING-DECLARES
+WARNING: undefined function: MODUS-INT::%SPECIAL-ONLY-DECLARES
+WARNING: undefined function: MODUS-INT:%RT-CONSP
+WARNING: undefined function: MODUS-INT:%IMAGE-HC-FAULT-FIXUP-P
+WARNING: undefined function: MODUS-INT:%NATIVE-SYM-P
+WARNING: undefined function: MODUS-INT:%HC-BARRIER-PUSH
+WARNING: undefined function: MODUS-INT:%HC-BARRIER-POP
+WARNING: undefined function: MODUS-INT:%E2-NAME-SET-FUNCTION-P
+WARNING: undefined function: MODUS-INT:%E2-NAME-INTERPRETED-P
+WARNING: undefined function: MODUS-INT:%GENERIC-FUNCTION-P
+WARNING: undefined function: MODUS-INT:PUTHASH
+WARNING: undefined function: MODUS-INT:%FIND-PACKAGE-INTERNAL
+WARNING: undefined function: MODUS-INT:%KERNEL-HOME-PKG-NAME-P
+WARNING: undefined function: MODUS-INT:%DYNB-BLOCK
+WARNING: undefined function: MODUS-INT:%OWN-REGION-OBJECT-P
+WARNING: undefined function: MODUS-INT:%GETHASH-PAIR
+WARNING: undefined function: MODUS-INT:%RT-OWN-ALLOC-BEGIN
+WARNING: undefined function: MODUS-INT:%RT-OWN-ALLOC-END
+WARNING: undefined function: MODUS-INT:GENERIC-ADD
+WARNING: undefined function: MODUS-INT:GENERIC-SUBTRACT
+WARNING: undefined function: MODUS-INT:GENERIC-MULTIPLY
+WARNING: undefined function: MODUS-INT:%FIXNUM-SHL-OR-NIL
+WARNING: undefined function: MODUS-INT:%MAKE-F32-VECTOR
+WARNING: undefined function: MODUS-INT:%F32-BITS-REF-RT
+WARNING: undefined function: MODUS-INT:%F32-BITS-SET-RT
+WARNING: undefined function: MODUS-INT:%F32-AREF
+WARNING: undefined function: MODUS-INT:%F32-ASET
+WARNING: undefined function: MODUS-INT:%SQRT-F-NEWTON
+WARNING: undefined function: MODUS-INT:%ROUND-TO-SINGLE-LISP
+WARNING: undefined function: MODUS-INT:%F32-AREF-RT
+WARNING: undefined function: MODUS-INT:%F32-ASET-RT
+WARNING: undefined function: MODUS-INT:%DBL
+WARNING: undefined function: MODUS-INT:%F64-AREF-RT
+WARNING: undefined function: MODUS-INT:%F64-ASET-RT
+WARNING: undefined function: MODUS-INT:%INTERP-FAULT-CONDITION
+WARNING: undefined function: MODUS-INT::I386L-LE32-LIST
+WARNING: undefined function: MODUS-INT::WRAP-IN-PE64-WIN
+WARNING: undefined function: MODUS-INT::WRAP-IN-ELF64-LE
+WARNING: undefined function: MODUS-INT::WRAP-IN-ELF32-LE-I386
+WARNING: undefined function: MODUS-INT::WRAP-IN-ELF32-LE-ARM
+WARNING: undefined function: MODUS-INT::WRAP-IN-ELF32-LE-RISCV
+WARNING: undefined function: MODUS-INT::WRAP-IN-ELF64-LE-RISCV
+WARNING: undefined function: MODUS-INT::LINUX-AARCH64-LAYOUT-SYMS
+WARNING: undefined function: MODUS-INT::WRAP-IN-ELF64-LE-AA64
+WARNING: undefined function: MODUS-INT::LINUX-X64-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::WIN64-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-AARCH64-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-RISCV-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-RISCV32-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-PPC64-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-PPC32-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-68K-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-ARM32-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::LINUX-I386-BOOT-DESCRIPTOR
+WARNING: undefined function: MODUS-INT::I386-CONSOLE-BOOT-DESCRIPTOR
+WARNING: undefined function: %SOURCE-CELL-AS-TEXT
+
+=== Building generic Modus image ===
+Reading source files...
+  FASL fingerprint: (defun %fasl-compiler-fingerprint () "mfasl1-DB8F9000D2623929-x64")
+WARNING: undefined function: LAYOUT-COINIT-REST-TEXT
+  WARN: implicit global *SELFHOST-CROSS-TOOLING-SOURCE*
+;; modus host: mvm/mvm.lisp DEFPACKAGE :MODUS-INT: package error on NIL
+  prelude: 306242 chars
+  gc:      166235 chars
+  hosted-actors: 843261 chars
+  rt:      20069 chars
+  rtest:   24174 chars
+  bridge:  2992014 chars
+Generating sft-auto / sym-name-auto / runtime-macros init...
+  genera:  34172 chars (compat source baked for boot-time eval)
+  sb-shim: 179671 chars (sb-thread/sb-bsd-sockets source baked for boot-time eval)
+  asdf:    116876 chars (interface source baked for boot-time eval)
+  WARN: implicit global *NC-LEAN-BOOT-SKIP*
+WARNING: undefined function: %NC-FILTER
+WARNING: undefined function: %NC-LEAN-KERNEL-MAIN
+WARNING: undefined function: %NC-ADD-SYMBOLS
+WARNING: undefined function: %NC-EMITTED-CALLEE-ROOTS
+WARNING: undefined function: %NC-SHAKE
+  WARN: implicit global *SHAKE-KEPT-PREFIXES*
+WARNING: undefined function: %NC-EMITTED-CALLEE-ROOTS
+WARNING: undefined function: %SHAKE-ADD-TOKENS
+WARNING: undefined function: %SHAKE-DEFUNS
+  WARN: implicit global *SELFHOST-CROSS-TOOLING-SOURCE*
+  defuns found: 6815
+  kernel globals found: 1340
+  sft-auto: 570712 chars
+  symbol names found: 17457
+  WARN: implicit global *MAC-COLD-NAMES-OUT*
+  WARN: implicit global *NOKIA-COLD-NAMES-OUT*
+  macro names found: 90
+Assembling full source...
+Full source: 9558254 characters
+Blob read check: OK (0 skipped forms)
+WARNING: undefined function: EMIT-BYTES
+WARNING: undefined function: EMIT-LE32
+WARNING: undefined function: EMIT-LINUX-X64-CHOOSE-HEAP
+WARNING: undefined function: EMIT-LE64
+WARNING: undefined function: EMIT-LINUX-X64-HEAP-TAIL
+WARNING: undefined function: EMIT-BYTES
+WARNING: undefined function: EMIT-BYTES
+WARNING: undefined function: EMIT-LE32
+WARNING: undefined function: EMIT-LE64
+WARNING: undefined function: EMIT-BYTES
+WARNING: undefined function: EMIT-LE32
+WARNING: undefined function: EMIT-LE64
+WARNING: undefined function: WIN64-CONFIGURE-BUILD
+;; image arity check: all
+
+Compiling generic image (9558254 chars)...
+;; check-fixed-addresses (build-generic-cli): 265 entries, 0 overlaps, 30 sanctioned, 147/161 constants bound and checked
+;; check-fixed-addresses ratchet: 0 unregistered literal uses (0 distinct), allowlist 1 row
+;;   the allowlist can SHRINK by 1 row (MODUS_FIXED_ADDR_ALLOWLIST_WRITE=1):
+;;     mvm/build-cl-repl-common.lisp abs #x1000FFFF: 0 now, 1 allowed
+;; check-source-parses: 269 files swept, 0 unreadable
+;; check-global-inits (build-generic-cli): 6788 defuns, 4833 reachable from KERNEL-MAIN, 1350 globals, init-all-globals called at boot; 0 findings
+;; check-let-of-unregistered-special (build-generic-cli): 0 LET/LET* of an unregistered earmuffed name — 0 DYNAMIC-INTENT (0 baselined), 0 LEXICAL-ONLY
+  NOTE: redefining DO-TESTS  (old: mvm/rt.lisp:288, new: mvm/rtest.lisp:414)
+  WARN: implicit global PI
+  NOTE: redefining %CORE-FROM-START  (old: lib/save-image.lisp:111, new: after:lib/cli-toplevel.lisp:2)
+  NOTE: redefining %CORE-TO-START  (old: lib/save-image.lisp:113, new: after:lib/cli-toplevel.lisp:3)
+  NOTE: redefining %CORE-SPACE-SIZE  (old: lib/save-image.lisp:115, new: after:lib/cli-toplevel.lisp:4)
+  NOTE: redefining %CORE-PAGE-BASE  (old: lib/save-image.lisp:117, new: after:lib/cli-toplevel.lisp:5)
+  NOTE: redefining %CORE-BITMAP-BASE  (old: lib/save-image.lisp:119, new: after:lib/cli-toplevel.lisp:6)
+  NOTE: redefining %CORE-HEAP-BASE  (old: lib/save-image.lisp:123, new: after:lib/cli-toplevel.lisp:12)
+  NOTE: redefining %CORE-RESTORE-WINDOW  (old: lib/save-image.lisp:350, new: after:lib/cli-toplevel.lisp:16)
+  NOTE: redefining %U32-VECTORS-P  (old: mvm/prelude.lisp:485, new: after:lib/cli-toplevel.lisp:34)
+  NOTE: redefining %F64-VECTORS-P  (old: mvm/prelude.lisp:493, new: after:lib/cli-toplevel.lisp:36)
+  NOTE: redefining %IMAGE-TLS-WIDTH-P  (old: mvm/prelude.lisp:517, new: after:lib/cli-toplevel.lisp:38)
+  NOTE: redefining %IMAGE-HC-FAULT-FIXUP-P  (old: mvm/prelude.lisp:519, new: after:lib/cli-toplevel.lisp:39)
+  NOTE: redefining %NARROW-STRINGS-P  (old: mvm/prelude.lisp:501, new: after:lib/cli-toplevel.lisp:41)
+  NOTE: redefining %BULK-COPY  (old: mvm/prelude.lisp:768, new: mvm/native-bulk.lisp:15)
+  NOTE: redefining %BULK-COPY-U8  (old: mvm/prelude.lisp:746, new: mvm/native-bulk.lisp:19)
+  NOTE: redefining %FILL-WORDS  (old: mvm/prelude.lisp:902, new: mvm/native-bulk.lisp:23)
+  NOTE: redefining %FILL-U8  (old: mvm/prelude.lisp:790, new: mvm/native-bulk.lisp:27)
+  NOTE: redefining %BULK-COPY-U32  (old: mvm/prelude.lisp:847, new: mvm/native-bulk-u32.lisp:7)
+  NOTE: redefining %BULK-COPY-F32  (old: mvm/prelude.lisp:864, new: mvm/native-bulk-u32.lisp:12)
+  NOTE: redefining %FILL-U32  (old: mvm/prelude.lisp:884, new: mvm/native-bulk-u32.lisp:17)
+  NOTE: redefining %BULK-COPY-F64  (old: mvm/prelude.lisp:675, new: mvm/native-bulk-u32.lisp:33)
+  NOTE: redefining %FILL-F64  (old: mvm/prelude.lisp:693, new: mvm/native-bulk-u32.lisp:37)
+  NOTE: redefining %FILL-F32  (old: mvm/prelude.lisp:894, new: mvm/native-bulk-u32.lisp:48)
+  NOTE: redefining %FS-WRITE-PIXEL-ROWS  (old: mvm/cl-fileio.lisp:1647, new: mvm/native-pixels-x64.lisp:10)
+  NOTE: redefining %FS-PAGE-COPY  (old: mvm/cl-fileio.lisp:1617, new: mvm/native-pixels-x64.lisp:40)
+  NOTE: redefining %U32-RECT-UNIFORM-P  (old: mvm/cl-fileio.lisp:1685, new: mvm/native-pixels-x64.lisp:47)
+  NOTE: redefining %ADLER32-UPDATE  (old: mvm/cl-fileio.lisp:1752, new: mvm/native-pixels-x64.lisp:58)
+  NOTE: redefining %U32-TO-CPIXELS  (old: mvm/cl-fileio.lisp:1703, new: mvm/native-pixels-x64.lisp:66)
+  NOTE: redefining %FIXNUM-VECTOR-REBASE  (old: mvm/cl-fileio.lisp:1721, new: mvm/native-pixels-x64.lisp:72)
+  NOTE: redefining %AES-CTR-XOR  (old: mvm/cl-fileio.lisp:1735, new: mvm/native-pixels-x64.lisp:93)
+  NOTE: redefining %GHASH-UPDATE  (old: mvm/cl-fileio.lisp:1744, new: mvm/native-pixels-x64.lisp:106)
+  NOTE: redefining AP-SCHEDULER  (old: net/actors.lisp:549, new: net/hosted-actors-post.lisp:60)
+  NOTE: redefining SMP-INIT  (old: net/actors.lisp:277, new: net/hosted-actors-post.lisp:81)
+  NOTE: redefining %HA-SPAWN-T2  (old: net/hosted-actors-post.lisp:343, new: net/hosted-sync.lisp:388)
+  NOTE: redefining %IRT-NS  (old: mvm/cl-fileio.lisp:4126, new: net/hosted-sync.lisp:492)
+  NOTE: redefining %IRUN-NS  (old: mvm/cl-fileio.lisp:4131, new: net/hosted-sync.lisp:496)
+  NOTE: redefining SLEEP  (old: mvm/cl-fileio.lisp:3962, new: net/hosted-sync.lisp:571)
+  NOTE: redefining WAKE-IDLE-AP  (old: net/actors.lisp:305, new: net/hosted-sync.lisp:868)
+  NOTE: redefining AP-SCHEDULER-BLOCKED  (old: net/actors.lisp:544, new: net/hosted-sync.lisp:880)
+  NOTE: redefining %RT-RESERVE  (old: mvm/prelude.lisp:3227, new: net/hosted-sync.lisp:1595)
+  NOTE: redefining %RT-OWN-ALLOC-BEGIN  (old: mvm/prelude.lisp:3235, new: net/hosted-sync.lisp:1630)
+  NOTE: redefining %RT-OWN-ALLOC-END  (old: mvm/prelude.lisp:3242, new: net/hosted-sync.lisp:1652)
+  NOTE: redefining %PUBLISH-FENCE  (old: mvm/prelude.lisp:1762, new: net/hosted-sync.lisp:1831)
+  NOTE: redefining %RT-ENTER-LOCKED  (old: mvm/prelude.lisp:3994, new: net/hosted-sync.lisp:1841)
+  NOTE: redefining %RT-LEAVE-LOCKED  (old: mvm/prelude.lisp:3996, new: net/hosted-sync.lisp:1897)
+  NOTE: redefining %RT-ABANDON  (old: mvm/prelude.lisp:3998, new: net/hosted-sync.lisp:1924)
+  NOTE: redefining %FS-IO-PAGE  (old: mvm/cl-fileio.lisp:57, new: net/hosted-sync.lisp:4151)
+  NOTE: redefining %CORE-EXTRA-ADDR  (old: lib/save-image.lisp:142, new: net/hosted-sync.lisp:4188)
+  NOTE: redefining %CORE-EXTRA-LEN  (old: lib/save-image.lisp:144, new: net/hosted-sync.lisp:4189)
+  NOTE: redefining %CORE-EXTRA-OK-P  (old: lib/save-image.lisp:146, new: net/hosted-sync.lisp:4191)
+  NOTE: redefining %CORE-GEOMETRY-OK-P  (old: lib/save-image.lisp:152, new: net/hosted-sync.lisp:4197)
+  NOTE: redefining %CORE-ADOPT-GEOMETRY  (old: lib/save-image.lisp:165, new: net/hosted-sync.lisp:4202)
+  NOTE: redefining %SOCK-ADDR-BUF  (old: net/hosted-sockets.lisp:51, new: net/hosted-sockets-post.lisp:220)
+  NOTE: redefining %SOCK-IO-BUF  (old: net/hosted-sockets.lisp:53, new: net/hosted-sockets-post.lisp:228)
+  NOTE: redefining %SOCK-IO-CAP  (old: net/hosted-sockets.lisp:55, new: net/hosted-sockets-post.lisp:236)
+  NOTE: redefining %FD-INPUT-READY-P  (old: mvm/cl-fileio.lisp:584, new: net/hosted-sockets-post.lisp:856)
+  NOTE: redefining %SOCK-CONNECT-FD  (old: net/hosted-sockets.lisp:119, new: net/hosted-sockets-post.lisp:1269)
+  NOTE: redefining %SOCK-WRITE  (old: net/hosted-sockets.lisp:120, new: net/hosted-sockets-post.lisp:1270)
+  NOTE: redefining %SOCK-READ  (old: net/hosted-sockets.lisp:121, new: net/hosted-sockets-post.lisp:1271)
+  NOTE: redefining %SYS-READ-RAW  (old: mvm/cl-fileio.lisp:370, new: net/hosted-sockets-post.lisp:1284)
+  NOTE: redefining %SYS-WRITE-RAW  (old: mvm/cl-fileio.lisp:381, new: net/hosted-sockets-post.lisp:1289)
+  NOTE: redefining SOCKET-ACCEPT  (old: net/hosted-sockets.lisp:327, new: net/hosted-sockets-post.lisp:1294)
+  NOTE: redefining UDP-RECVFROM  (old: net/hosted-sockets.lisp:298, new: net/hosted-sockets-post.lisp:1298)
+  NOTE: redefining %CORE-JIT-BUMP-SLOT  (old: lib/save-image.lisp:82, new: lib/save-image-x64.lisp:9)
+  NOTE: redefining %CORE-CONS-BITMAP-BASE  (old: lib/save-image.lisp:121, new: lib/save-image-x64.lisp:16)
+  NOTE: redefining %CORE-POST-RESTORE  (old: lib/save-image.lisp:611, new: net/hosted-ssh.lisp:278)
+  WARN: implicit global LAMBDA-LIST-KEYWORDS
+  NOTE: redefining IEEE-FLOAT-HI32  (old: mvm/compiler.lisp:5331, new: mvm/float-slot-overrides.lisp:44)
+  NOTE: redefining IEEE-FLOAT-LO32  (old: mvm/compiler.lisp:5334, new: mvm/float-slot-overrides.lisp:46)
+  NOTE: redefining IEEE-FLOAT-BITS  (old: mvm/compiler.lisp:5316, new: mvm/float-slot-overrides.lisp:48)
+  NOTE: redefining %LIT-BIGNUM-BIG-P  (old: mvm/compiler.lisp:5444, new: mvm/float-slot-overrides.lisp:118)
+  NOTE: redefining %LIT-BN-LO  (old: mvm/compiler.lisp:5448, new: mvm/float-slot-overrides.lisp:124)
+  NOTE: redefining %LIT-BN-HI  (old: mvm/compiler.lisp:5452, new: mvm/float-slot-overrides.lisp:130)
+  NOTE: redefining %LIT-BB-SIGN  (old: mvm/compiler.lisp:5456, new: mvm/float-slot-overrides.lisp:136)
+  NOTE: redefining %LIT-BB-NLIMBS  (old: mvm/compiler.lisp:5458, new: mvm/float-slot-overrides.lisp:140)
+  NOTE: redefining %LIT-BB-LIMB  (old: mvm/compiler.lisp:5463, new: mvm/float-slot-overrides.lisp:145)
+  WARN: implicit global *A64-PCREL*
+  WARN: implicit global *A64-TLS-WINDOW*
+  WARN: implicit global *A64-TLS-TSD-OFFSET*
+  WARN: implicit global *A64-TLS-TSD-TPIDR*
+  WARN: implicit global *AARCH64-JIT-ADRP-FIXUPS*
+  WARN: implicit global setq *AARCH64-JIT-MODE*
+  WARN: implicit global setq *AARCH64-FN-ALIGN-OFFSET*
+  WARN: implicit global setq *A64-JIT-PAGE-REJECT*
+  WARN: implicit global *AARCH64-LI-CONST-PATCHES*
+  WARN: implicit global *AARCH64-CALL-RELOCS*
+  WARN: implicit global *AARCH64-FN-ADDR-RELOCS*
+  WARN: implicit global *AARCH64-FN-ADDR-LOCAL-RELOCS*
+  WARN: implicit global *AARCH64-CALL-RELOC-NARGS*
+  NOTE: redefining COMPUTE-NAME-HASH  (old: mvm/compiler.lisp:5297, new: mvm/mvm-eval.lisp:6545)
+  NOTE: redefining NORMALIZE-NAME  (old: mvm/compiler.lisp:5468, new: mvm/mvm-eval.lisp:6597)
+  NOTE: redefining NAME-EQ  (old: mvm/compiler.lisp:7019, new: mvm/mvm-eval.lisp:6606)
+  NOTE: redefining %MEXP-MEMO-EPOCH  (old: mvm/compiler.lisp:7155, new: mvm/mvm-eval.lisp:6615)
+  NOTE: redefining %FORM-KEY  (old: mvm/compiler.lisp:7184, new: mvm/mvm-eval.lisp:6620)
+  NOTE: redefining %E2-CONST-REGISTER  (old: mvm/compiler.lisp:1594, new: mvm/mvm-eval.lisp:6642)
+  WARN: implicit global *FN-PREPACK-REQ*
+  WARN: implicit global setq *LINUX-X64-R14-OFFSET*
+  NOTE: redefining %DEFERRED-PACKAGE-HOOK  (old: mvm/cl-packages.lisp:583, new: after:mvm/translate-x64.lisp:39214)
+  NOTE: redefining %FORCE-DEFERRED-INSTALLS  (old: mvm/cl-packages.lisp:592, new: after:mvm/translate-x64.lisp:39226)
+  NOTE: redefining %DEFERRED-PENDING-P  (old: mvm/cl-packages.lisp:597, new: after:mvm/translate-x64.lisp:39233)
+  NOTE: redefining MACHINE-INSTANCE  (old: mvm/cl-fileio.lisp:3975, new: after:mvm/translate-x64.lisp:39455)
+  NOTE: redefining MACHINE-TYPE  (old: mvm/cl-fileio.lisp:3978, new: after:mvm/translate-x64.lisp:39458)
+  NOTE: redefining MACHINE-VERSION  (old: mvm/cl-fileio.lisp:3981, new: after:mvm/translate-x64.lisp:39461)
+  WARN: implicit global setq ARRAY-TOTAL-SIZE-LIMIT
+  WARN: implicit global setq ARRAY-DIMENSION-LIMIT
+  WARN: implicit global setq ARRAY-RANK-LIMIT
+  WARN: implicit global setq CHAR-CODE-LIMIT
+  NOTE: redefining %JIT-ENABLED-P  (old: mvm/mvm-eval.lisp:141, new: after:lib/runtime-backquote.lisp:207)
+  init-all-globals: 921 init thunks
+  static keywords: 883
+  static literal slots: 2116
+  FN ED-SCALAR-MULT: offset=7661989 len=1203 (net/crypto.lisp:1276)
+  FN ED-BASE-MULT: offset=7663192 len=352 (net/crypto.lisp:1291)
+  FN ED-ADD: offset=7657957 len=4032 (net/crypto.lisp:1232)
+  FN ED-DOUBLE: offset=7656197 len=1760 (net/crypto.lisp:1194)
+  FN USB-KEEPALIVE: offset=8010414 len=67 (net/hosted-ssh.lisp:73)
+  FN ED25519-SIGN-FAST: offset=7773297 len=536 (net/ssh.lisp:48)
+
+  === 32 unresolved calls to 18 functions (→ %%unresolved-fn @ offset 720260 → nil) ===
+      10 × SB-EXT::POSIX-GETENV
+       3 × MODUS.SSH::MKSYM
+       2 × SB-KERNEL::DOUBLE-FLOAT-LOW-BITS
+       2 × SB-KERNEL::DOUBLE-FLOAT-HIGH-BITS
+       2 × MODUS.SSH::SYMBOL-EQ
+       1 × MODUS-INT::A64-BUFFER-CODE
+       1 × MODUS-INT::A64-BUFFER-POSITION
+       1 × MODUS-INT::TRANSLATE-MVM-TO-AARCH64
+       1 × MODUS-INT::NET-HANDLE-TCP
+       1 × MODUS-INT::ICMP-HANDLE
+       1 × MODUS-INT::ARP-REPLY
+       1 × MODUS-INT::BUF-READ-U16-MEM
+       1 × MODUS.NET::NIC-RX-BUF
+       1 × MODUS.NET::NIC-RECEIVE
+       1 × MODUS-INT::IO-DELAY
+       1 × MODUS-INT::NET-ACTOR-MAIN
+       1 × MODUS-INT::TRY-ALLOC-OBJ
+       1 × MODUS-INT::DECOMPRESS
+  GC trampoline emitted, %GC-COLLECT wired
+  Handler-stack helpers emitted (push/pop)
+;; image sections: native 28237580, constant pool 3942720, NFN table 148776, source blob 8 bytes
+;; check-compiler-warns (build-generic-cli): implicit-global=13 implicit-global-setq=8
+;; check-compiler-warns (build-generic-cli): 1 non-fatal shape above baseline:
+;;   - implicit-global = 13 (baseline 12) — 1 NEW instance
+;; gv-cache: 877 global slots assigned
+;; redef-check: 0 undeclared redefinitions
+;; pkg-check: 0 cross-package calls resolved by bare name
+;; global-pkg-check: 0 cross-package global references, 0 names defined in two packages
+;; quote-pkg-check: 0 names quoted in two kernel packages (of 2116 quoted symbols)
+;; fn-collision-check: 0 function names defined in two kernel packages (of 9210)
+
+Wrote 32730081 bytes to /out/modus-linux-x64
+Usage: /out/modus-linux-x64 <script.lisp>
+AB: build done in 435642 ms; JIT arena used 29649 KB
+AB-OUTPUT /out/modus-linux-x64 32730081 bytes sha256 113c90ff7ce5ffddb2c63225fc2bdb744ecdd116807e79e8c96a4eb48cdb1ae2 (1337 ms)
+AB-MANIFEST 561 bytes sha256 16a3129359e5027e728477486cd24988996b142b99d1f6084176bdc3992a3095
+AB-REPORT-DATA 89990a7e09cc36b5308fc383d8a7a7febd7b85184ca1dabf2246aa03ff6fea03d4eb34d9a434484f47b68c36f5084403cc8252c06ea25c77ae0ea0852e210aba
+AB-REPORT asked the PSP in 39 ms
+AB-REPORT 1184 bytes, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+AB-REPORT-STATUS ok
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 11944 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 11356 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 32751616 bytes at A8000000
+AB-STOP

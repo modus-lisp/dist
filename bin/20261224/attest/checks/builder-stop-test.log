@@ -1,0 +1,7 @@
+shim    62 cases, 0 failed
+load    62 cases, 0 failed
+build   279 cases, 0 failed
+end     279 cases, 0 failed
+controls: 32 gates pointed at an IRETQ, seen to resume; the wipe wipes (525 s)
+PASS
+rc=0

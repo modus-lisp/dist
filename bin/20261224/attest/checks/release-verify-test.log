@@ -1,0 +1,27 @@
+ok   the release
+ok   refused: an unknown name
+ok   refused: a changed program
+ok   refused: a program no manifest names
+ok   refused: a hidden file
+ok   refused: a release with a target missing
+ok   refused: a changed archive
+ok   the release with its own anchor files overwritten (they are not read)
+ok   refused: a release altered to name a withdrawn builder
+ok   refused: a withdrawn builder's report, its measurement asked for
+ok   a VCEK bound to the report's chip and TCB
+ok   refused: another chip's VCEK
+ok   refused: this chip's VCEK at another TCB
+ok   refused: a VCEK with no extensions
+ok   refused: a policy that allows migration
+ok   refused: a report naming a migration agent
+ok   refused: a debug guest
+ok   a real report, AMD's root pinned
+ok   refused: our own signer with no chain
+ok   refused: our own root where AMD's is pinned
+ok   refused: a pinned root and no chain
+ok   refused: another root
+ok   refused: no signature check asked for
+ok   refused: a misspelled option
+ok   refused: launch firmware below the minimum
+PASS
+rc=0

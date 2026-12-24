@@ -1,0 +1,12 @@
+ok   release.tar is H 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+ok   stage0.rom measures to 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+ok   modus-builder-linux-x64
+ok   modus-builder-windows-x64.exe
+ok   modus-kiln-windows-x64.exe
+ok   modus-linux-arm64
+ok   modus-linux-x64
+ok   modus-macos-arm64
+ok   modus.mvmw
+ok   modus-windows-x64.exe
+PASS: 8 programs, release -
+rc=0

@@ -1,0 +1,14 @@
+PASS reproducible: two builds, same bytes
+PASS per-blob ROMs differ only in #xFF00..#xFF1F (32 bytes)
+PASS the hash at #xFF00 is the blob's SHA-256
+    reset_addr 0xffffff5a
+    metadata version 1, 3 descriptors
+    desc 0x00800000 +0x10000 type 1
+    desc 0x00810000 +0x1000 type 3
+    desc 0x00811000 +0x1000 type 2
+PASS QEMU's parsers (11.1.3) find the reset block and the metadata
+PASS control: QEMU's parser rejects the ROM with one footer byte zeroed
+PASS measurement, 1 vCPU (EPYC-Milan): a1c846d24acfafe4011d3bdb6817e272b8d6f808b10820c949efeb5ad8b7e0fa47043d7d423706a687415b191d9a570a
+PASS measurement, 2 vCPU (EPYC-Milan): 6bf8a48afe912fe53a891c0b553dd829e4d3c69fc4f909cceb9e4ec36e79734b2ac9433b508dee08e4b99810d0240058
+PASS another blob's ROM measures differently: e3258f9ab292104b1c309ea42a1b5c6fafd10613f09cac850fcf3ff7b1c4ad618cb6e4179fa553c6463746cc86b684ca
+rc=0

@@ -1,0 +1,22 @@
+version 3 guest_svn 0 policy 0x30000 vmpl 0 sig_algo 1 signed_by VCEK
+current_tcb 0xd518000000000004 reported_tcb 0xd517000000000004 committed_tcb 0xd518000000000004 launch_tcb 0xd518000000000004
+chip_id b081501a3d2844f1b52bbfed551b50f29704af6feebd05183ccebaefe404d7706ab3060432cf176ba33a2632eb74272ff92f64c47289f113052658472f4d96d6
+report_data 18a0dd9669aaf8db406ccd609946d867e7d15106d3186fc226c9fe9e5287d66dbb9098ea49d495e1ddbb1f0f7b71d6c5c044d1fc51e1518db54dc3651467d3c3
+measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+policy debug off: True
+no migration agent: True
+measurement not revoked: True 
+vmpl 0: True
+signed by a VCEK, ECDSA P-384: True
+host_data caf876ac9cbcac3d464051e61b6f7994323609e339df4bc2bb357867643fa222
+host_data matches: True
+reported_tcb >= min_tcb (d517000000000004): True
+launch_tcb >= min_tcb: True
+report_data matches: True
+measurement matches: True
+chip_id matches: True
+the root is the pinned ARK: True
+signing key <- ASK/ASVK <- ARK chain: True | ARK CN=ARK-Milan,O=Advanced Micro Devices,ST=CA,L=Santa Clara,C=US,OU=Engineering
+VCEK is this chip's at this TCB: True 
+signature (VCEK/VLEK): valid
+VERDICT PASS

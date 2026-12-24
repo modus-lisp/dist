@@ -1,0 +1,89 @@
+== release /mnt/data-fast/claude/round-9bf290ff/round/work/release.tar 29245440 bytes, H 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+== target macos-arm64; HOST_DATA given: 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30; expect build
+== builder measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf, guest RAM 2800 MB
+== qemu pid 2086327 (host CPUs 96-127,224-255)
+== guest stopped waiting after 548 s
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: blob   b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002611c10 kernel 0000000002601c10
+stage0-builder: RAM: 00000000000a557c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 24486 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2893 ms
+AB-HOST-DATA 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+AB-INPUTS 29245440 bytes sha256 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30 (1798 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 979 files, 28477535 bytes from the input archive (uptime 30967 ms)
+AB-TARGET macos-arm64
+AB: building ../vessel/host/build/build-macos-cli.lisp
+AB: build done in 481623 ms; JIT arena used 30424 KB
+AB-OUTPUT /out/modus-macos-arm64 40246512 bytes sha256 2331d6ce130dece7c390335fa795897bca374959e0102bad92cd6603ae32e995 (1651 ms)
+AB-MANIFEST 584 bytes sha256 0353ce1e3eec4c2700ae49e3d1da7dd4717c808a993be7da0920df36768056f5
+AB-REPORT-DATA aeb344dadc2787f53f5a67f20f8f803005f49af8662d75510b3f5a7cdd609f2b727f90dc60d5c60a764a75d4255067d482a61c1f1d845a8ad3bbe1bb56d8e9ec
+AB-REPORT asked the PSP in 41 ms
+AB-REPORT 1184 bytes, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+AB-REPORT-STATUS ok
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12006 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 11387 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 40267776 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 231 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 9bf290ffc9b4140468ade5a992c9bda1ace026b2
+inputs 29245440 sha256:1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+host-data 1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30
+target macos-arm64
+script ../vessel/host/build/build-macos-cli.lisp
+env MODUS_SOURCE_COMMIT=9bf290ffc9b4140468ade5a992c9bda1ace026b2
+env MODUS_BUILD_ID=163522831
+env MODUS_MACOS_OUT=/out/modus-macos-arm64
+output /out/modus-macos-arm64 40246512 sha256:2331d6ce130dece7c390335fa795897bca374959e0102bad92cd6603ae32e995
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == macos-arm64
+== /out/modus-macos-arm64: the bytes match the manifest
+== modus-macos-arm64 == SBCL's build (2331d6ce130dece7c390335fa795897bca374959e0102bad92cd6603ae32e995)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (1a5cb93b343b97a4256f47e91db5ef2915ac9bdec66f16698e51d9f30e3eab30)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS

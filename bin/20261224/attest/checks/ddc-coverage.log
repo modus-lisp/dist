@@ -1,0 +1,27 @@
+ok   sbcl: its shim + its kernel == builder.blob (b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1)
+ok   sbcl: its ROM names that blob and == stage0.rom
+ok   sbcl: shim.bin 27504 bytes, sha256 b18641b65b866bd6c2c13a32c773437e8bf7171542dca58af2bbc6de4d68902f
+ok   sbcl: that ROM measures to 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+ok   ccl: its shim + its kernel == builder.blob (b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1)
+ok   ccl: its ROM names that blob and == stage0.rom
+ok   ccl: shim.bin 27504 bytes, sha256 b18641b65b866bd6c2c13a32c773437e8bf7171542dca58af2bbc6de4d68902f
+ok   ccl: that ROM measures to 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+ok   abcl: its shim + its kernel == builder.blob (b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1)
+ok   abcl: its ROM names that blob and == stage0.rom
+ok   abcl: shim.bin 27504 bytes, sha256 b18641b65b866bd6c2c13a32c773437e8bf7171542dca58af2bbc6de4d68902f
+ok   abcl: that ROM measures to 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+     shim offset 001000                      resident-start:
+     shim offset 001AAD                      resident-end:
+     shim offset 002000                      crypto-start:
+     shim offset 002000                      lisp-gcm:
+     shim offset 0020D0                      lisp-scan:
+     shim offset 0027DA                      crypto-end:
+     crypto: 27504 bytes against 27504, 2 differ, first at 0x2444
+ok   control crypto: as it must be
+     resident: 27504 bytes against 27504, 1 differ, first at 0x1740
+ok   control resident: as it must be
+     stage0: 65536 bytes against 65536, 1 differ, first at 0x34e
+ok   control stage0: as it must be
+     unchanged: 65536 bytes against 65536, 0 differ, first at -0x1
+ok   control unchanged: as it must be
+ddc-coverage failures: 0
