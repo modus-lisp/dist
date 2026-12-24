@@ -147,7 +147,7 @@ so their attestations could be forged by anyone with access to the attesting CPU
 says exactly what that means).  Their programs are removed; their `attest/` stays as the record.
 
 Since `20261216` every program is attested: built in an AMD SEV-SNP confidential VM by a bare-metal
-modus, with a CPU-signed report under `attest/`.  `attest/verify.sh` checks them, and `RELEASE.md`
+modus, with a CPU-signed report under `attest/`.  modus's `scripts/release-verify.sh DIR RELEASE` checks them, and `RELEASE.md`
 says what that does and does not prove.  That release also adds `modus-linux-arm64` and
 `modus.mvmw`, the web image.  `20261222` replaces its arm64 programs, whose threads crash.
 `20261223` is the first release from the long-lived builder: one builder and one launch measurement

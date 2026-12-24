@@ -1,5 +1,21 @@
 # modus 20261223: one attested builder for many releases
 
+> **Two notes, 2026-12-24, from a review of the builder.**
+>
+> **Check this release with the verifier in a modus checkout, not with one that came with it**:
+> `modus/scripts/release-verify.sh DIR 20261223`.  The `attest/verify.sh` shipped here read the
+> measurement and the archive hash it trusted from this same directory, so an altered copy of the
+> release naming the withdrawn builder of `20261222` would have passed it.  The release itself is
+> unchanged and passes the new verifier, which takes both from the modus repository.
+>
+> **What the attestation does not yet rule out: a host that injects exceptions.**  The builder's #VC
+> exception handler acts on what the hypervisor tells it without checking that the interrupted
+> instruction could have caused it (the class of attack published as WeSee, IEEE S&P 2024).  A host
+> able to mount it could plausibly obtain a report the builder did not mean to make.  We have not
+> demonstrated it, and it is far from typing a line at a serial port, but the CPU's report should
+> not be read as proof against such a host.  A builder that closes this is being made.  That the
+> programs are SBCL's bytes for this source does not depend on it.
+
 > **Superseded by [`20261223b`](../20261223b/).**  This release's attestations are sound, but its
 > builder compiles a release with its own compiler, so it reproduces SBCL only for releases whose
 > compiler matches its own.  `20261223b`'s builder loads each release's compiler from source; use
@@ -87,7 +103,8 @@ environment setting and each output's hash; the report's REPORT_DATA is the mani
 **1. The reports** (a minute).  With a checkout of modus at the commit above:
 
 ```sh
-attest/verify.sh path/to/modus
+git clone https://github.com/modus-lisp/modus     # a current checkout
+modus/scripts/release-verify.sh DIR 20261223         # DIR: this directory, downloaded
 ```
 
 `release.tar` is H; `recipe.sexp` is the archive's; with `sev-snp-measure` installed, `stage0.rom`

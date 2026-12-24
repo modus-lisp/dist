@@ -1,5 +1,21 @@
 # modus 20261223b: the builder compiles with the release's compiler
 
+> **Two notes, 2026-12-24, from a review of the builder.**
+>
+> **Check this release with the verifier in a modus checkout, not with one that came with it**:
+> `modus/scripts/release-verify.sh DIR 20261223b`.  The `attest/verify.sh` shipped here read the
+> measurement and the archive hash it trusted from this same directory, so an altered copy of the
+> release naming the withdrawn builder of `20261222` would have passed it.  The release itself is
+> unchanged and passes the new verifier, which takes both from the modus repository.
+>
+> **What the attestation does not yet rule out: a host that injects exceptions.**  The builder's #VC
+> exception handler acts on what the hypervisor tells it without checking that the interrupted
+> instruction could have caused it (the class of attack published as WeSee, IEEE S&P 2024).  A host
+> able to mount it could plausibly obtain a report the builder did not mean to make.  We have not
+> demonstrated it, and it is far from typing a line at a serial port, but the CPU's report should
+> not be read as proof against such a host.  A builder that closes this is being made.  That the
+> programs are SBCL's bytes for this source does not depend on it.
+
 Source: `modus-lisp/modus` commit `8ca1cbc962e9b523d941b27c72833253f3b81cab` (on `main`).
 Build ID `147463356` (`$((16#8ca1cbc))`).  Builder: modus `8ca1cbc9` itself (made from a clean
 `git archive` of that commit, vessel at its `vessel.pin` `66931465`, natrium `d0b1b4c8` beside it).
@@ -81,7 +97,8 @@ itself is not shipped: remake it from its README and `20261222`'s repos).
 **1. The reports** (a minute), with a checkout of modus at the commit above:
 
 ```sh
-attest/verify.sh path/to/modus
+git clone https://github.com/modus-lisp/modus     # a current checkout
+modus/scripts/release-verify.sh DIR 20261223b         # DIR: this directory, downloaded
 ```
 
 It checks `release.tar` is H, `recipe.sexp` is the archive's, `stage0.rom` measures to
