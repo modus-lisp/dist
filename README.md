@@ -164,6 +164,10 @@ Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
 Latest: [`bin/20261224/`](bin/20261224/).
 
+Releases are signed since `20261224` (`release.sig`) by modus's release key, a Nostr key:
+`npub1xthgtlmzyzdr47q0uc3vwje2epnj79kxfnclfjmrfsdmey2jcqmqyv9t4t`.  modus's
+`scripts/release-verify.sh` checks it.
+
 ### The desk as a bootable disk (proof of concept)
 
 [`bin/pc-20261219/`](bin/pc-20261219/) is the modus desk for a USB stick or SD card: it boots

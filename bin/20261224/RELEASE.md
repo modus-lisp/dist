@@ -6,6 +6,10 @@
 > to check).  Step 3 below used a script that did not tie its result to the reports' measurement; the
 > new one does.  That review did not finish the low-level guest code (stage 0, memory, exceptions,
 > keys), so that part has had one independent reviewer, not two.
+>
+> **Signed 2026-12-25** by modus's release key, which also signs the peas and the verifier's trusted list:
+> `npub1xthgtlmzyzdr47q0uc3vwje2epnj79kxfnclfjmrfsdmey2jcqmqyv9t4t`.  `release.sig` covers every file here,
+> this one included.  Compare the npub with a copy from somewhere other than this site and our GitHub.
 
 > **This release replaces `20261223` and `20261223b`, which are withdrawn.**  Their builders have the
 > holes described under "What changed", and their measurements are revoked in modus's
@@ -94,11 +98,15 @@ modus/scripts/release-verify.sh DIR 20261224      # DIR: this directory, downloa
 ```
 
 The measurement and H it trusts are in the checkout's `scripts/release-pins.txt`.  Nothing in this
-directory is believed, **but the checkout is**: step 1 is as good as your copy of the modus repository,
-whose commits are not signed.  Steps 2 and 3 replace that trust with your own work: they remake H and the
+directory is believed, **but the checkout is**: step 1 is as good as your copy of the modus repository.
+The list of trusted values in it is signed by the key above (the scripts are not); if you have the key from
+elsewhere, say so: `SIGNER=npub1... modus/scripts/release-verify.sh DIR 20261224`.  Steps 2 and 3 replace that trust with your own work: they remake H and the
 measurement from source.  It needs python3 with `cryptography`, and the network for AMD's
-certificates; with `sev-snp-measure` it also works the measurement out of `attest/stage0.rom`.  It does
-not check this file, `SHA256SUMS`, `attest/checks/` or the builder image.
+certificates; with `sev-snp-measure` it also works the measurement out of `attest/stage0.rom`.  With
+`release.sig` it also checks that every file in this directory is the one signed for.
+
+A copy from any Blossom server is as good as one from here:
+`modus/scripts/release-fetch.py SERVER 20261224 release.sig DIR`.
 
 **2. The archive is the source you audited.**
 
