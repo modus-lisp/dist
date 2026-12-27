@@ -1,0 +1,1 @@
+sbcl-reference modus-builder-windows-x64.exe 50976256 sha256:02bb104b64b6a4656b8287e3a63af127883c2c6956e3d0720be51c9f692e492f

@@ -1,0 +1,17 @@
+ok   BIP340 test vectors
+ok   sign a release
+ok   the signed release
+ok   refused: a changed RELEASE.md
+ok   refused: a file nobody signed for
+ok   refused: a changed index
+ok   refused: a changed trusted list
+ok   refused: another signer
+ok   refused: a changed signature
+ok   refused: no signature
+ok   refused: a release's signature on the list
+ok   refused: a key others can read
+ok   publish to a Blossom server and a relay
+ok   fetch it back
+ok   and verify what was fetched
+ok   refused: a server that changed a file
+PASS

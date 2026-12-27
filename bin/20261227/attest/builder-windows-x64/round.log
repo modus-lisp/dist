@@ -1,0 +1,91 @@
+== release /mnt/data-fast/claude/round-next/round3/work/release.tar 84572160 bytes, H 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+== target builder-windows-x64; HOST_DATA given: 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482; expect build
+== builder measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf, guest RAM 2800 MB
+== qemu pid 2445815 (host CPUs 96-127,224-255)
+== guest stopped waiting after 664 s
+snp-stage0: SEV_STATUS 0000000000000007
+snp-stage0: expect b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: blob   b92a740fb95a8c5b5a1d07f57b77897edf776b633db7910ed69a7460e08dc5b1
+snp-stage0: match, starting the blob
+stage0-builder: SEV_STATUS 0000000000000007 blob 0000000002611c10 kernel 0000000002601c10
+stage0-builder: RAM: 00000000000a557c pages taken
+stage0-builder: the builder's GHCB is registered; stage 0's shared region is private
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 27299 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 4728 ms
+AB-HOST-DATA 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+AB-INPUTS 84572160 bytes sha256 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482 (8934 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1041 files, 83761499 bytes from the input archive (uptime 53870 ms)
+AB-TARGET builder-windows-x64
+AB: building mvm/build-win64-cli.lisp
+AB: build done in 567981 ms; JIT arena used 31900 KB
+AB-OUTPUT /out/modus-builder-windows-x64.exe 50976256 bytes sha256 02bb104b64b6a4656b8287e3a63af127883c2c6956e3d0720be51c9f692e492f (2081 ms)
+AB-MANIFEST 646 bytes sha256 175f10e871441a92205b8bf632db3e08a684247908c1e8aa9a794dbea59030ee
+AB-REPORT-DATA ecac0d6bbcbb238172adfd05929d4a7d654d61dfe03c8086bb75831376a019b554da16e828875b841055d00d5880c5b188e37e7b0a417fdcb1e8726f1d2521af
+AB-REPORT asked the PSP in 38 ms
+AB-REPORT 1184 bytes, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+AB-REPORT-STATUS ok
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12208 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12260 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 50999296 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 266 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 9bf290ffc9b4140468ade5a992c9bda1ace026b2
+inputs 84572160 sha256:4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+host-data 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+target builder-windows-x64
+script mvm/build-win64-cli.lisp
+env MODUS_SOURCE_COMMIT=9027c593d1fc3d39415b2610d501eae8143b41c3
+env MODUS_BUILD_ID=151157849
+env MODUS_BUILDER=1
+env MODUS_NARROW_STRINGS=1
+env MODUS_WIN64_OUT=/out/modus-builder-windows-x64.exe
+output /out/modus-builder-windows-x64.exe 50976256 sha256:02bb104b64b6a4656b8287e3a63af127883c2c6956e3d0720be51c9f692e492f
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == builder-windows-x64
+== /out/modus-builder-windows-x64.exe: the bytes match the manifest
+== modus-builder-windows-x64.exe == SBCL's build (02bb104b64b6a4656b8287e3a63af127883c2c6956e3d0720be51c9f692e492f)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS

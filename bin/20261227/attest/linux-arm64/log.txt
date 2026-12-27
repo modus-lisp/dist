@@ -1,0 +1,40 @@
+AB-CLOCK tsc-hz 2000000000 uptime 27030 ms
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 4387 ms
+AB-HOST-DATA 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+AB-INPUTS 84572160 bytes sha256 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482 (8182 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1041 files, 83761499 bytes from the input archive (uptime 52537 ms)
+AB-TARGET linux-arm64
+AB: building mvm/build-aarch64-cli.lisp
+AB: build done in 563848 ms; JIT arena used 30890 KB
+AB-OUTPUT /out/modus-linux-arm64 35684127 bytes sha256 5975a2e2648124a62aa0a8134899ce7e323f6e201ef784b32b44af3bd4b2a45a (1454 ms)
+AB-MANIFEST 567 bytes sha256 c7542b4d2a6cf69f7a3fe538e422d2da15f31ab795fa39b640d096ea6a8086a1
+AB-REPORT-DATA a10acdaf3f6ede8cd774be34a9305c75cf05afa8ee42c6459083420595bda4deb924fa76248beab3a50a92462a663ef38bac43aa7cbd1e8fa066c73afa01d539
+AB-REPORT asked the PSP in 40 ms
+AB-REPORT 1184 bytes, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+AB-REPORT-STATUS ok
+AB-KEYSCAN   pattern 0 at 1C020
+AB-KEYSCAN   pattern 1 at 1C030
+AB-KEYSCAN   pattern 4 at 1C040
+AB-KEYSCAN   pattern 5 at 1C050
+AB-KEYSCAN   pattern 8 at 1C060
+AB-KEYSCAN   pattern 9 at 1C070
+AB-KEYSCAN   pattern 12 at 1C080
+AB-KEYSCAN   pattern 13 at 1C090
+AB-KEYSCAN   pattern 2 at 23000
+AB-KEYSCAN   pattern 3 at 23040
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12077 ms
+AB-KEYSCAN scanned [1000, A0000) and [100000, A8000000) in 12079 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END

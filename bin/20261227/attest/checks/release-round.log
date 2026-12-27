@@ -1,0 +1,94 @@
+make-source-tar: 74 repositories (.github apothecary beacon bobbin brotli-pure cabinet cairn cassette chirp chord cl-consensus cl-deposits cl-fips cl-frpc cl-marmot cl-nostr cl-payments cl-sev-snp cl-smb cl-tor cl-transport comb conch cram emissary ex-nihilo folio fs-apple fs-ext4 fs-fat gesso glass glass-apps glass-mcclim glass-sdl glass-webrtc illatio json-simple kiln loom mill modus modus-swank natrium operandi operandi-gui pagetree pigment png-pure quill reed reel scribe seal secp256k1-fast shuttle skep snpfw spool sqlite-pure stage stave stencil trellis vessel warp warren wax webp-pure webrtc-data webrtc-media weft witness zstd-pure), 7592 files, 213510144 bytes of tar
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/packages.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/packages-tmpGHU3ALSV.fasl
+; compilation finished in 0:00:00.001
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/deflate.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/deflate-tmpAAURSO1.fasl
+; compilation finished in 0:00:00.471
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/inflate.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/inflate-tmp5GEXGEG5.fasl
+; compilation finished in 0:00:00.138
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/inflate-stream.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/inflate-stream-tmpAR3FSGEY.fasl
+; compilation finished in 0:00:00.064
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/prefix.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/prefix-tmpJAIDFZTC.fasl
+; compilation finished in 0:00:00.112
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/lzw.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/lzw-tmp8V3J6PE9.fasl
+; compilation finished in 0:00:00.029
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/tar.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/tar-tmp9V47YWQF.fasl
+; compilation finished in 0:00:00.060
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/lzma.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/lzma-tmp9BN22RMA.fasl
+; compilation finished in 0:00:00.233
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/crc16.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/crc16-tmp1CXFJSK9.fasl
+; compilation finished in 0:00:00.009
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/adc.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/adc-tmpX4BRKI0R.fasl
+; compilation finished in 0:00:00.014
+; compiling file "/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/zip.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/zip-tmpQ371UGST.fasl
+; compilation finished in 0:00:00.045
+
+; file: /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/tree/cram/src/deflate.lisp
+; in: DEFUN CRAM::EMIT-BLOCK
+;     (AREF CRAM::*CLEN-ORDER* CRAM::I)
+; 
+; caught WARNING:
+;   undefined variable: CRAM::*CLEN-ORDER*
+; 
+; caught WARNING:
+;   undefined variable: CRAM::*CLEN-ORDER*
+; 
+; compilation unit finished
+;   Undefined variable:
+;     CRAM::*CLEN-ORDER*
+;   caught 2 WARNING conditions
+make-source-tar: /mnt/data-fast/claude/round-next/round3/work/tmpsuv2k13o/src.tar.lzma, 56070643 bytes
+left out, as no build reads them (files): cl-transport/docs 2, cl-transport/test 3, cram/test 11, kiln/media 1, kiln/test 8, modus/docs 173, modus/probes 26, modus/proof 438, modus/scripts 136, modus/systems 1, modus/test 728, modus/tests 24, modus/web 26, natrium/test 36, vessel/test 13
+wrote /mnt/data-fast/claude/round-next/round3/work/release.tar 84572160 bytes
+== 03:50:35 release archive 84572160 bytes, H 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482 (modus 9027c593d1fc3d39415b2610d501eae8143b41c3)
+== 03:50:36 SBCL reference linux-x64: pid 2431691
+== 03:50:36 SBCL reference windows-x64: pid 2431703
+== 03:50:36 SBCL reference macos-arm64: pid 2431716
+== 03:50:36 SBCL reference linux-arm64: pid 2431729
+== 03:50:36 SBCL reference web: pid 2431742
+== 03:50:36 SBCL reference builder-linux-x64: pid 2431755
+== 03:50:36 SBCL reference builder-windows-x64: pid 2431768
+== 03:50:36 SBCL reference kiln-windows-x64: pid 2431781
+== 03:50:36 SBCL reference zip: pid 2431794
+== 03:55:25 linux-x64: guest round pid 2445589
+== 03:55:25 windows-x64: guest round pid 2445599
+== 03:55:25 macos-arm64: guest round pid 2445609
+== 03:55:25 linux-arm64: guest round pid 2445622
+== 03:55:25 web: guest round pid 2445632
+== 03:55:25 builder-linux-x64: guest round pid 2445653
+== 03:55:25 builder-windows-x64: guest round pid 2445663
+== 03:55:25 kiln-windows-x64: guest round pid 2445679
+== 03:55:25 zip: guest round pid 2445690
+release round: modus 9027c593d1fc3d39415b2610d501eae8143b41c3, archive H 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482, measurement 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf
+linux-x64              PASS
+windows-x64            PASS
+macos-arm64            PASS
+linux-arm64            PASS
+web                    PASS
+builder-linux-x64      PASS
+builder-windows-x64    PASS
+kiln-windows-x64       PASS
+zip                    PASS
+before publishing, scripts/release-pins.txt needs: release NAME 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482 30b7f65c2f9ae3bed1cfe71c71c9a6f7bfdbb23b13a6527e1a7a691f9c6f510df98e5d05e04e93582056038dc02540bf linux-x64 windows-x64 macos-arm64 linux-arm64 web builder-linux-x64 builder-windows-x64 kiln-windows-x64 zip
+then sign the list (release-nostr.lisp pins) and the release (release-nostr.lisp release)

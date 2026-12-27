@@ -1,0 +1,9 @@
+natrium moved from d0b1b4c8 (20261224) to 79d44b6c.  Test suites with the new commit, on SBCL 2.2.9
+(asdf:test-system, each repository at the commit in attest/src-repos.txt):
+
+passed      natrium, natrium/secp256k1, seal, conch, cairn, cl-transport, cl-tor, cl-nostr, secp256k1-fast, beacon,
+            cl-payments, cl-sev-snp, wax, cl-smb
+incomplete  cl-marmot: its MLS and NIP-44 test vectors were not downloaded; the tests that need none pass
+
+With the old natrium, cl-nostr and what needs it (beacon, cl-marmot) do not load: they use natrium/chacha20, which it
+does not have.  kiln's repos.lock names the new one.

@@ -1,0 +1,65 @@
+;;; /build/recipe.sexp -- written by scripts/make-release-archive.py; read as DATA
+(:modus-release-recipe 1
+ :repos (("cairn" . "b2f7d27f7586be6cd78fb3e55d2abd1dc98d8c4b")
+         ("cl-transport" . "19394b9ca11c128812ab45631c9e82eec31117b9")
+         ("conch" . "3d90a0f1349f987336d24f19494881eb972f5f6f")
+         ("cram" . "b5715949a63c2f630a64212450c455a71b4b7fd8")
+         ("kiln" . "06bd1c8d5a85773ea3f30c11ca3db57c2e15d596")
+         ("modus" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("natrium" . "79d44b6c28ef905aaa5c22fcde925d222468ce72")
+         ("seal" . "271a9786f641c9d906783bddc17763d65e1d109f")
+         ("vessel" . "5fde04c73f1a3a1ed7596677cb334457455474a1"))
+ :targets (
+  ("linux-x64" :script "mvm/build-generic-cli.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_CLI_OUT" . "/out/modus-linux-x64"))
+   :outputs ("/out/modus-linux-x64"))
+  ("windows-x64" :script "mvm/build-win64-cli.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_WIN64_OUT" . "/out/modus-windows-x64.exe"))
+   :outputs ("/out/modus-windows-x64.exe"))
+  ("macos-arm64" :script "../vessel/host/build/build-macos-cli.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_MACOS_OUT" . "/out/modus-macos-arm64"))
+   :outputs ("/out/modus-macos-arm64"))
+  ("linux-arm64" :script "mvm/build-aarch64-cli.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_CLI_OUT" . "/out/modus-linux-arm64"))
+   :outputs ("/out/modus-linux-arm64"))
+  ("web" :script "mvm/build-web.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_NO_JIT" . "1")
+         ("MODUS_WEB_OUT" . "/out/modus.mvmw"))
+   :outputs ("/out/modus.mvmw"))
+  ("builder-linux-x64" :script "mvm/build-generic-cli.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_BUILDER" . "1")
+         ("MODUS_NARROW_STRINGS" . "1")
+         ("MODUS_CLI_OUT" . "/out/modus-builder-linux-x64"))
+   :outputs ("/out/modus-builder-linux-x64"))
+  ("builder-windows-x64" :script "mvm/build-win64-cli.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_BUILDER" . "1")
+         ("MODUS_NARROW_STRINGS" . "1")
+         ("MODUS_WIN64_OUT" . "/out/modus-builder-windows-x64.exe"))
+   :outputs ("/out/modus-builder-windows-x64.exe"))
+  ("kiln-windows-x64" :script "mvm/build-kiln-windows.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("MODUS_BUILDER" . "1")
+         ("MODUS_NARROW_STRINGS" . "1")
+         ("MODUS_KILN_OUT" . "/out/modus-kiln-windows-x64.exe"))
+   :outputs ("/out/modus-kiln-windows-x64.exe"))
+  ("zip" :script "mvm/build-release-zip.lisp" :root "/modus/"
+   :env (("MODUS_SOURCE_COMMIT" . "9027c593d1fc3d39415b2610d501eae8143b41c3")
+         ("MODUS_BUILD_ID" . "151157849")
+         ("RELEASE_NAME" . "20261227")
+         ("RELEASE_ZIP_OUT" . "/out/modus-20261227.zip"))
+   :outputs ("/out/modus-20261227.zip"))))
