@@ -1,0 +1,72 @@
+== release /mnt/data-fast/claude/release-20261227/attest/release.tar 84572160 bytes, H 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+== target linux-x64; HOST_DATA given: 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482; expect build
+== builder measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1, guest RAM 2800 MB
+== qemu pid 2198975 (host CPUs 96-127,224-255)
+== guest stopped waiting after 503 s
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 25926 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 1996 ms
+AB-HOST-DATA 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+AB-INPUTS 84572160 bytes sha256 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482 (4712 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1041 files, 83761499 bytes from the input archive (uptime 37202 ms)
+AB-TARGET linux-x64
+AB: building mvm/build-generic-cli.lisp
+AB: build done in 436610 ms; JIT arena used 29664 KB
+AB-OUTPUT /out/modus-linux-x64 33385712 bytes sha256 d702570413b6ec00add2cc9a9ecc2bc288227406dbc4d640165e519276ad1ec4 (1364 ms)
+AB-MANIFEST 561 bytes sha256 b116c2632bc6302fe8f73d7dd2c916bb2f8da62175af1b31e73cf046a4d5baa3
+AB-REPORT-DATA 985f3b7ec9c00dc64ca3c5c1e227ca1b7917b8a71c11f5a18b33379b525c29671928d79874c6f765603ffcc9ffa751af15f83694337e04682cd0948df24fba98
+AB-REPORT asked the PSP in 41 ms
+AB-REPORT 1184 bytes, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+AB-REPORT-STATUS ok
+AB-KEYSCAN [0, A0000), [100000, C000000) and [C200000, A8000000) in 16951 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 33406976 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 228 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 245b5e4f6c49a3aa4db512e00594835305f69151
+inputs 84572160 sha256:4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+host-data 4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482
+target linux-x64
+script mvm/build-generic-cli.lisp
+env MODUS_SOURCE_COMMIT=9027c593d1fc3d39415b2610d501eae8143b41c3
+env MODUS_BUILD_ID=151157849
+env MODUS_CLI_OUT=/out/modus-linux-x64
+output /out/modus-linux-x64 33385712 sha256:d702570413b6ec00add2cc9a9ecc2bc288227406dbc4d640165e519276ad1ec4
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == linux-x64
+== /out/modus-linux-x64: the bytes match the manifest
+== modus-linux-x64 == SBCL's build (d702570413b6ec00add2cc9a9ecc2bc288227406dbc4d640165e519276ad1ec4)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (4a89eb3e2eb4a61d2909fd87fb4065dc5c8ba4e755acc44b1838b9b072063482)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS
+rc 0

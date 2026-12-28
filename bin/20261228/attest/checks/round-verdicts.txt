@@ -1,0 +1,10 @@
+release round: modus 245b5e4f6c49a3aa4db512e00594835305f69151, archive H 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+linux-x64              PASS
+windows-x64            PASS
+macos-arm64            PASS
+linux-arm64            PASS
+web                    PASS
+builder-linux-x64      PASS
+builder-windows-x64    PASS
+kiln-windows-x64       PASS
+zip                    PASS

@@ -1,0 +1,29 @@
+AB-CLOCK tsc-hz 2000000000 uptime 29229 ms
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 1993 ms
+AB-HOST-DATA 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+AB-INPUTS 85432320 bytes sha256 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f (4758 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1074 files, 84588742 bytes from the input archive (uptime 40600 ms)
+AB-TARGET zip
+AB: building mvm/build-release-zip.lisp
+AB: build done in 1388713 ms; JIT arena used 38002 KB
+AB-OUTPUT /out/modus-20261228.zip 92202275 bytes sha256 744e11d85fce6e493610268d2c54a6fd3a7d9ee4d3946b8ea06e74608d9031dc (4418 ms)
+AB-MANIFEST 588 bytes sha256 2dcf26847e47e1de3e15d20bc4dc25d635ac0182b2c9b5a1d1c0772e23be7570
+AB-REPORT-DATA 70525dc06c4b135f0c2d4ec00b93ba53e222e34e8979bc51874c9c4b41d6a148d8e13c163523fc20fa0237894cc9e6c66274cb20a8878d2a33a8f02ff16067a8
+AB-REPORT asked the PSP in 45 ms
+AB-REPORT 1184 bytes, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+AB-REPORT-STATUS ok
+AB-KEYSCAN [0, A0000), [100000, C000000) and [C200000, A8000000) in 16002 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END

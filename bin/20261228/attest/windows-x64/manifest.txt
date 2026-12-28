@@ -1,0 +1,12 @@
+modus-attested-build 2
+builder measured-by-launch 245b5e4f6c49a3aa4db512e00594835305f69151
+inputs 85432320 sha256:55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+host-data 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+target windows-x64
+script mvm/build-win64-cli.lisp
+env MODUS_SOURCE_COMMIT=245b5e4f6c49a3aa4db512e00594835305f69151
+env MODUS_BUILD_ID=38122980
+env MODUS_WIN64_OUT=/out/modus-windows-x64.exe
+output /out/modus-windows-x64.exe 43242496 sha256:fe286990d8b02f877dbb7e0fbbedeb24fc51fcc178e3d599427c77bfab0e2be4
+result ok
+end

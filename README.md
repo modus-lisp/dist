@@ -159,13 +159,15 @@ for every release, the release's source named by its SHA-256 in each report's HO
 zip (the zip was never attested).  `20261223b` replaces its builder with one that compiles each release
 with the release's own compiler, so one builder and measurement serve later releases too.  `20261224`'s builder
 is hardened against the machine it runs on.  `20261227` was built by that same builder, and its
-zip is attested too.
+zip is attested too.  `20261228` has a new builder, whose firmware is proved in Lean.
 
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
-Latest: [`bin/20261227/`](bin/20261227/); most people want its zip, `modus-20261227.zip`.
-**Until the attesting machine's processor firmware is updated, don't rely on the reports of `20261224` and `20261227`
-against whoever controls that machine**: see the note at the top of each `RELEASE.md`.  The programs are SBCL's bytes.
+Latest: [`bin/20261228/`](bin/20261228/); most people want its zip, `modus-20261228.zip`.
+
+**The reports do not hold against whoever administers the attesting machine**: its processor firmware has known,
+published weaknesses and can't be updated for now.  modus's verifier says so with its PASS.  What needs no trust is that
+every program is byte for byte SBCL's build of the published source.
 
 Releases are signed since `20261224` (`release.sig`) by modus's release key, a Nostr key:
 `npub1xthgtlmzyzdr47q0uc3vwje2epnj79kxfnclfjmrfsdmey2jcqmqyv9t4t`.  modus's

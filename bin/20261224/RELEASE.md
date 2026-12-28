@@ -5,8 +5,8 @@
 > AMD's fix for [loading malicious microcode](https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3019.html)
 > starts at `0x0A0011DB`), and a review found weaknesses in the builder.  We know of no forged report.  The
 > programs are byte for byte SBCL's builds of the published source, which you can check without trusting the
-> reports.  A new builder, and updated firmware, will come with a later release.  How the earlier releases came to be
-> withdrawn is in [This Week in Modus No. 42](https://modus-lisp.github.io/issues/2026-12-26/).
+> reports.  [`20261228`](../20261228/) has a new builder; the firmware can't be updated for now, as the board has no newer
+> BIOS, so the same caveat holds there.  How the earlier releases came to be withdrawn is in [This Week in Modus No. 42](https://modus-lisp.github.io/issues/2026-12-26/).
 
 > **Corrected 2026-12-24, after another review.  The programs and reports are unchanged.**
 > **Update your modus checkout before checking any release**: the earlier `release-verify.sh` could

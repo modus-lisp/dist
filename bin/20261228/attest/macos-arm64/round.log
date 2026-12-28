@@ -1,0 +1,71 @@
+== release /mnt/data-fast/claude/round-next2/round/work/release.tar 85432320 bytes, H 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+== target macos-arm64; HOST_DATA given: 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f; expect build
+== builder measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1, guest RAM 2800 MB
+== qemu pid 2253871 (host CPUs 96-127,224-255)
+== guest stopped waiting after 563 s
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 28921 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2009 ms
+AB-HOST-DATA 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+AB-INPUTS 85432320 bytes sha256 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f (4754 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1074 files, 84588742 bytes from the input archive (uptime 40304 ms)
+AB-TARGET macos-arm64
+AB: building ../vessel/host/build/build-macos-cli.lisp
+AB: build done in 492560 ms; JIT arena used 31814 KB
+AB-OUTPUT /out/modus-macos-arm64 40940016 bytes sha256 3f8cbb1c6c6e69410f0a39be8ddc7584c02da921a31906d95aa9291a28d468ee (1819 ms)
+AB-MANIFEST 583 bytes sha256 c39675f72c015317a91264671b180181c1c70743e9ffb9f3193e379760bd2dfc
+AB-REPORT-DATA 86e3cb113720a13e172ace27e7b4c6c886a09899d353e1f487955453d13450637bc743edef0db649fac38af28567ef75cbb58f6a9b3a329497eb69e5274c8c1a
+AB-REPORT asked the PSP in 43 ms
+AB-REPORT 1184 bytes, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+AB-REPORT-STATUS ok
+AB-KEYSCAN [0, A0000), [100000, C000000) and [C200000, A8000000) in 16476 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 40964096 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 233 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 245b5e4f6c49a3aa4db512e00594835305f69151
+inputs 85432320 sha256:55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+host-data 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+target macos-arm64
+script ../vessel/host/build/build-macos-cli.lisp
+env MODUS_SOURCE_COMMIT=245b5e4f6c49a3aa4db512e00594835305f69151
+env MODUS_BUILD_ID=38122980
+env MODUS_MACOS_OUT=/out/modus-macos-arm64
+output /out/modus-macos-arm64 40940016 sha256:3f8cbb1c6c6e69410f0a39be8ddc7584c02da921a31906d95aa9291a28d468ee
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == macos-arm64
+== /out/modus-macos-arm64: the bytes match the manifest
+== modus-macos-arm64 == SBCL's build (3f8cbb1c6c6e69410f0a39be8ddc7584c02da921a31906d95aa9291a28d468ee)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS

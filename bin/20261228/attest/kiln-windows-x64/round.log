@@ -1,0 +1,73 @@
+== release /mnt/data-fast/claude/round-next2/round/work/release.tar 85432320 bytes, H 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+== target kiln-windows-x64; HOST_DATA given: 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f; expect build
+== builder measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1, guest RAM 2800 MB
+== qemu pid 2253985 (host CPUs 96-127,224-255)
+== guest stopped waiting after 548 s
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 29523 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 1984 ms
+AB-HOST-DATA 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+AB-INPUTS 85432320 bytes sha256 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f (4760 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1074 files, 84588742 bytes from the input archive (uptime 40891 ms)
+AB-TARGET kiln-windows-x64
+AB: building mvm/build-kiln-windows.lisp
+AB: build done in 472255 ms; JIT arena used 31985 KB
+AB-OUTPUT /out/modus-kiln-windows-x64.exe 52834608 bytes sha256 81b8270a810aefa4af64526c6b54184a178ba7970f9cedb7e474f296f711c7ff (2314 ms)
+AB-MANIFEST 638 bytes sha256 89baeb182aa767068ecf5d52fa017284f885d4854eeafadc0ccdf9c1b1e7222a
+AB-REPORT-DATA 716007ac43910b1d131fe82b629d4c1959ee9477b6db786cfa107ef3d8afa626ca226116078eee303856ab2478ad85de65545c29d4d0c1eca117452f2f680b95
+AB-REPORT asked the PSP in 45 ms
+AB-REPORT 1184 bytes, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+AB-REPORT-STATUS ok
+AB-KEYSCAN [0, A0000), [100000, C000000) and [C200000, A8000000) in 16521 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 52858880 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 338 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 245b5e4f6c49a3aa4db512e00594835305f69151
+inputs 85432320 sha256:55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+host-data 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+target kiln-windows-x64
+script mvm/build-kiln-windows.lisp
+env MODUS_SOURCE_COMMIT=245b5e4f6c49a3aa4db512e00594835305f69151
+env MODUS_BUILD_ID=38122980
+env MODUS_BUILDER=1
+env MODUS_NARROW_STRINGS=1
+env MODUS_KILN_OUT=/out/modus-kiln-windows-x64.exe
+output /out/modus-kiln-windows-x64.exe 52834608 sha256:81b8270a810aefa4af64526c6b54184a178ba7970f9cedb7e474f296f711c7ff
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == kiln-windows-x64
+== /out/modus-kiln-windows-x64.exe: the bytes match the manifest
+== modus-kiln-windows-x64.exe == SBCL's build (81b8270a810aefa4af64526c6b54184a178ba7970f9cedb7e474f296f711c7ff)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS

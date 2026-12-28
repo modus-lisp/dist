@@ -1,0 +1,15 @@
+ok   the trusted list is signed by npub1xthgtlmzyzdr47q0uc3vwje2epnj79kxfnclfjmrfsdmey2jcqmqyv9t4t, 2026-12-27 04:36 UTC
+ok   release.tar is H 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+ok   stage0.rom measures to 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+ok   modus-linux-x64
+ok   modus-windows-x64.exe
+ok   modus-macos-arm64
+ok   modus-linux-arm64
+ok   modus.mvmw
+ok   modus-builder-linux-x64
+ok   modus-builder-windows-x64.exe
+ok   modus-kiln-windows-x64.exe
+ok   modus-20261228.zip
+Not checked, and this release is not signed as a whole: RELEASE.md, SHA256SUMS,
+and in attest/ everything but release.tar, stage0.rom, vcek.pem and each target's manifest.txt and report.bin.
+PASS: 9 programs, release -

@@ -1,0 +1,35 @@
+ok   modus-linux-x64: 19 lines, the same as SBCL's
+ok   modus-builder-linux-x64: 19 lines, the same as SBCL's
+ok   modus-linux-arm64: 19 lines, the same as SBCL's
+ok   modus-windows-x64.exe: 19 lines, the same as SBCL's
+ok   modus-builder-windows-x64.exe: 19 lines, the same as SBCL's
+ok   modus-kiln-windows-x64.exe: 19 lines, the same as SBCL's
+== 19 passed, 0 failed
+kiln: kiln: unpacking into C:/users/claude/AppData/Local/modus/kiln/1884363-4007461552/
+modus.exe --kiln COMMAND -- kiln with nothing installed but modus.exe.
+  windows [--no-sync] [--no-build] [--dest=DIR]
+ok   modus.mvmw: 16 lines, the same as SBCL's
+top: modus-20261228
+src: 73 repositories, 7782 files
+repl.sh: (+ 1 2) and --eval (* 6 7) answered
+desk.sh --help: rc 0, 10 flags
+RELEASE-ZIP PASS
+repl.sh:
+Modus REPL (hosted).  Ctrl-D to exit.
+> 
+3 3
+> 
+"Modus" "Modus"
+> 
+
+
+(:CRAM 6890 3434 T) 
+(:SHA256 "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad") 
+real	0m9.637s
+user	0m8.117s
+sys	0m1.498s
+
+desk.sh (Linux, from the zip): page 1865 bytes, 1 glass; VNC greeting b'RFB 003.008\n'
+still listening: 0
+make-release-zip.lisp run by modus-linux-x64: the same zip as SBCL and the guest
+macOS: not run, there was no Mac.  The .cmd launchers: not run, this Wine has no cmd.exe

@@ -1,0 +1,73 @@
+== release /mnt/data-fast/claude/round-next2/round/work/release.tar 85432320 bytes, H 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+== target builder-linux-x64; HOST_DATA given: 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f; expect build
+== builder measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1, guest RAM 2800 MB
+== qemu pid 2254056 (host CPUs 96-127,224-255)
+== guest stopped waiting after 543 s
+stage0-builder: kernel to #x100000, jump
+AB-CLOCK tsc-hz 2000000000 uptime 28849 ms
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 1994 ms
+AB-HOST-DATA 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+AB-INPUTS 85432320 bytes sha256 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f (4756 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1074 files, 84588742 bytes from the input archive (uptime 40222 ms)
+AB-TARGET builder-linux-x64
+AB: building mvm/build-generic-cli.lisp
+AB: build done in 469983 ms; JIT arena used 31143 KB
+AB-OUTPUT /out/modus-builder-linux-x64 39471322 bytes sha256 742c0d5738b9ba79a59a4843913a7d5c175d5de8d33cbcd906bff7d6c2a510d6 (1786 ms)
+AB-MANIFEST 631 bytes sha256 da275bd285b02ede866c476499258cdd3923266eaf7d781ceee0748680bf74e5
+AB-REPORT-DATA f2f37a4c06d6a61b8e7c018677d880c7ff7d93285c8353bc49d252e32e489067ef7a54bd3507407e07657408c37eb73fc083b13ffac3a44f2534e50a236241d9
+AB-REPORT asked the PSP in 45 ms
+AB-REPORT 1184 bytes, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+AB-REPORT-STATUS ok
+AB-KEYSCAN [0, A0000), [100000, C000000) and [C200000, A8000000) in 16580 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
+AB-RESULTS 5 files, 39493632 bytes at A8000000
+AB-STOP
+== read 5 files from the guest in 248 ms
+== report status: ok
+--- manifest
+modus-attested-build 2
+builder measured-by-launch 245b5e4f6c49a3aa4db512e00594835305f69151
+inputs 85432320 sha256:55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+host-data 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+target builder-linux-x64
+script mvm/build-generic-cli.lisp
+env MODUS_SOURCE_COMMIT=245b5e4f6c49a3aa4db512e00594835305f69151
+env MODUS_BUILD_ID=38122980
+env MODUS_BUILDER=1
+env MODUS_NARROW_STRINGS=1
+env MODUS_CLI_OUT=/out/modus-builder-linux-x64
+output /out/modus-builder-linux-x64 39471322 sha256:742c0d5738b9ba79a59a4843913a7d5c175d5de8d33cbcd906bff7d6c2a510d6
+result ok
+end
+== manifest inputs == the release archive
+== manifest host-data == H
+== manifest target == builder-linux-x64
+== /out/modus-builder-linux-x64: the bytes match the manifest
+== modus-builder-linux-x64 == SBCL's build (742c0d5738b9ba79a59a4843913a7d5c175d5de8d33cbcd906bff7d6c2a510d6)
+== verify-report.py: PASS
+== verify-builder-report.lisp (cl-sev-snp): PASS
+    cl-sev-snp: chain ARK->ASK->VCEK, signature, validity, chip_id/TCB == VCEK, debug off, VMPL 0: yes
+    the root is the pinned ARK (scripts/release-pins.txt): yes
+    measurement == the builder's: yes  (8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1)
+    host_data == H (SHA-256 of the release archive), not zero: yes  (55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f)
+    report_data == SHA-512(manifest): yes
+    chip_id == CHIP_ID: yes
+    policy debug off: yes
+    no migration agent (policy MIGRATE_MA off, REPORT_ID_MA all ones): yes
+    measurement not revoked (scripts/release-pins.txt): yes
+    vmpl 0: yes
+    reported_tcb >= d517000000000004: yes  (04000000000017d5)
+    launch_tcb >= d517000000000004: yes  (04000000000018d5)
+    VERDICT PASS
+PASS

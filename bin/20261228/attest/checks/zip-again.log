@@ -1,0 +1,62 @@
+make-release-zip: 74 repositories, 7782 files (0.6s)
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/packages.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/packages-tmpGHU3ALSV.fasl
+; compilation finished in 0:00:00.002
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/deflate.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/deflate-tmpAAURSO1.fasl
+; compilation finished in 0:00:00.547
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/inflate.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/inflate-tmp5GEXGEG5.fasl
+; compilation finished in 0:00:00.170
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/inflate-stream.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/inflate-stream-tmpAR3FSGEY.fasl
+; compilation finished in 0:00:00.069
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/prefix.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/prefix-tmpJAIDFZTC.fasl
+; compilation finished in 0:00:00.086
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/lzw.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/lzw-tmp8V3J6PE9.fasl
+; compilation finished in 0:00:00.042
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/tar.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/tar-tmp9V47YWQF.fasl
+; compilation finished in 0:00:00.161
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/lzma.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/lzma-tmp9BN22RMA.fasl
+; compilation finished in 0:00:00.426
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/crc16.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/crc16-tmp1CXFJSK9.fasl
+; compilation finished in 0:00:00.009
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/adc.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/adc-tmpX4BRKI0R.fasl
+; compilation finished in 0:00:00.014
+; compiling file "/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/zip.lisp" (written 09 DEC 2026 08:31:37 PM):
+
+; wrote /mnt/data-fast/claude/round-next2/round/work/ziptree/cache/common-lisp/sbcl-2.2.9.debian-linux-x64/mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/zip-tmpQ371UGST.fasl
+; compilation finished in 0:00:00.046
+
+; file: /mnt/data-fast/claude/round-next2/round/work/ziptree/tree/cram/src/deflate.lisp
+; in: DEFUN CRAM::EMIT-BLOCK
+;     (AREF CRAM::*CLEN-ORDER* CRAM::I)
+; 
+; caught WARNING:
+;   undefined variable: CRAM::*CLEN-ORDER*
+; 
+; caught WARNING:
+;   undefined variable: CRAM::*CLEN-ORDER*
+; 
+; compilation unit finished
+;   Undefined variable:
+;     CRAM::*CLEN-ORDER*
+;   caught 2 WARNING conditions
+make-release-zip: /mnt/data-fast/claude/round-next2/round/work/ziptree/modus-20261228.zip, 92,202,275 bytes: 7792 files, 607 directories (42.0s)
+make-release-zip: done (42.0s)

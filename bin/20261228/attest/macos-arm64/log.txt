@@ -1,0 +1,29 @@
+AB-CLOCK tsc-hz 2000000000 uptime 28921 ms
+AB-MEMMAP 000000000000-0000000A0000 free
+AB-MEMMAP 000000100000-0000A8000000 free
+AB-MEMMAP usable 2687 MB, top A8000000
+AB-MEMMAP layout fits
+AB: natrium loaded in 2009 ms
+AB-HOST-DATA 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f
+AB-INPUTS 85432320 bytes sha256 55622cb7058b2b7d71a07c856e1f2e916cb547808acd525562dcba5ccad0091f (4754 ms)
+AB-INPUTS match HOST_DATA
+AB: mounted 1074 files, 84588742 bytes from the input archive (uptime 40304 ms)
+AB-TARGET macos-arm64
+AB: building ../vessel/host/build/build-macos-cli.lisp
+AB: build done in 492560 ms; JIT arena used 31814 KB
+AB-OUTPUT /out/modus-macos-arm64 40940016 bytes sha256 3f8cbb1c6c6e69410f0a39be8ddc7584c02da921a31906d95aa9291a28d468ee (1819 ms)
+AB-MANIFEST 583 bytes sha256 c39675f72c015317a91264671b180181c1c70743e9ffb9f3193e379760bd2dfc
+AB-REPORT-DATA 86e3cb113720a13e172ace27e7b4c6c886a09899d353e1f487955453d13450637bc743edef0db649fac38af28567ef75cbb58f6a9b3a329497eb69e5274c8c1a
+AB-REPORT asked the PSP in 43 ms
+AB-REPORT 1184 bytes, measurement 8cb1b4e5db60a62e2f72106d11b68a75ef81bea81dcf07e113162b22edea396be984b7a29635a278224407160abe64e1
+AB-REPORT-STATUS ok
+AB-KEYSCAN [0, A0000), [100000, C000000) and [C200000, A8000000) in 16476 ms
+AB-KEYSCAN VMPCK0 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK0 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK1 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK1 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK2 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK2 in RAM: 0 before the erase, 0 after
+AB-KEYSCAN VMPCK3 in RAM: 2 before the erase, 0 after
+AB-KEYSCAN H of VMPCK3 in RAM: 0 before the erase, 0 after
+AB-END
