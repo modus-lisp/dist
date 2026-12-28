@@ -164,6 +164,8 @@ zip is attested too.
 Each release's `RELEASE.md` names the source commit and
 `SHA256SUMS` its files; `docs/building.md` in modus says how to rebuild and check them.
 Latest: [`bin/20261227/`](bin/20261227/); most people want its zip, `modus-20261227.zip`.
+**Until the attesting machine's processor firmware is updated, don't rely on the reports of `20261224` and `20261227`
+against whoever controls that machine**: see the note at the top of each `RELEASE.md`.  The programs are SBCL's bytes.
 
 Releases are signed since `20261224` (`release.sig`) by modus's release key, a Nostr key:
 `npub1xthgtlmzyzdr47q0uc3vwje2epnj79kxfnclfjmrfsdmey2jcqmqyv9t4t`.  modus's

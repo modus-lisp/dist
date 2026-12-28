@@ -1,5 +1,13 @@
 # modus 20261227: a later release, built by the same builder
 
+> **Note, 2026-12-28.  These reports should not be relied on against someone who controls the machine that made
+> them.**  Its processor firmware predates AMD's fixes for known attacks on SEV-SNP (it runs microcode `0x0A0011D5`;
+> AMD's fix for [loading malicious microcode](https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3019.html)
+> starts at `0x0A0011DB`), and a review found weaknesses in the builder.  We know of no forged report.  The
+> programs are byte for byte SBCL's builds of the published source, which you can check without trusting the
+> reports.  A new builder, and updated firmware, will come with a later release.  How the earlier releases came to be
+> withdrawn is in [This Week in Modus No. 42](https://modus-lisp.github.io/issues/2026-12-26/).
+
 Source: `modus-lisp/modus` commit `9027c593d1fc3d39415b2610d501eae8143b41c3`.  Build ID `151157849` (`$((16#9027c59))`).
 
 Nine files.  Each was built inside an AMD SEV-SNP confidential VM by a bare-metal modus with no operating

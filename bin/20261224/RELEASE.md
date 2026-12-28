@@ -1,5 +1,13 @@
 # modus 20261224: the builder is hardened against its own host
 
+> **Note, 2026-12-28.  These reports should not be relied on against someone who controls the machine that made
+> them.**  Its processor firmware predates AMD's fixes for known attacks on SEV-SNP (it runs microcode `0x0A0011D5`;
+> AMD's fix for [loading malicious microcode](https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3019.html)
+> starts at `0x0A0011DB`), and a review found weaknesses in the builder.  We know of no forged report.  The
+> programs are byte for byte SBCL's builds of the published source, which you can check without trusting the
+> reports.  A new builder, and updated firmware, will come with a later release.  How the earlier releases came to be
+> withdrawn is in [This Week in Modus No. 42](https://modus-lisp.github.io/issues/2026-12-26/).
+
 > **Corrected 2026-12-24, after another review.  The programs and reports are unchanged.**
 > **Update your modus checkout before checking any release**: the earlier `release-verify.sh` could
 > probably have been made to run commands by a maliciously prepared copy of a release (this one is safe
